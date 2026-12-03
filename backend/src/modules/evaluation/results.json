@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-11-20T01:52:18.473Z",
+  "jobs": 60,
+  "candidates": 120,
+  "relevantThreshold": "grade>=2",
+  "note": "Synthetic labels: validates pipeline, not real-world hiring accuracy.",
+  "results": {
+    "tfidf (keyword baseline)": {
+      "P@5": 0.96,
+      "P@10": 0.95,
+      "R@10": 0.55,
+      "MRR": 0.989,
+      "nDCG@10": 0.888
+    },
+    "skills only": {
+      "P@5": 0.997,
+      "P@10": 0.988,
+      "R@10": 0.576,
+      "MRR": 1,
+      "nDCG@10": 0.996
+    },
+    "hybrid (tfidf+skills+exp)": {
+      "P@5": 0.997,
+      "P@10": 0.993,
+      "R@10": 0.578,
+      "MRR": 1,
+      "nDCG@10": 0.98
+    }
+  }
+}

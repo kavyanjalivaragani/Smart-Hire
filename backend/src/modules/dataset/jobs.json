@@ -1,0 +1,1061 @@
+[
+ {
+  "id": "J001",
+  "family": "frontend",
+  "title": "Frontend Developer",
+  "companyName": "Kiran Systems",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "full-time",
+  "requirements": [
+   "ReactJS",
+   "Responsive Design",
+   "CSS",
+   "Jest",
+   "TypeScript",
+   "Redux"
+  ],
+  "description": "We are hiring a Frontend Developer. You will build and maintain production systems using ReactJS, Responsive Design, CSS, Jest. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J002",
+  "family": "frontend",
+  "title": "Web Developer",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "full-time",
+  "requirements": [
+   "CSS",
+   "Git",
+   "Tailwind CSS",
+   "TypeScript"
+  ],
+  "description": "We are hiring a Web Developer. You will build and maintain production systems using CSS, Git, Tailwind CSS, TypeScript. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J003",
+  "family": "frontend",
+  "title": "React Developer",
+  "companyName": "Zenith Apps",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "CSS",
+   "HTML",
+   "Tailwind CSS",
+   "Jest"
+  ],
+  "description": "We are hiring a React Developer. You will build and maintain production systems using CSS, HTML, Tailwind CSS, Jest. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J004",
+  "family": "frontend",
+  "title": "Frontend Developer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "JS",
+   "Responsive Design",
+   "ReactJS",
+   "Git",
+   "Redux",
+   "Tailwind CSS",
+   "HTML"
+  ],
+  "description": "We are hiring a Frontend Developer. You will build and maintain production systems using JavaScript, Responsive Design, ReactJS, Git. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J005",
+  "family": "frontend",
+  "title": "Frontend Developer",
+  "companyName": "Datawave",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "Git",
+   "Tailwind CSS",
+   "HTML",
+   "React",
+   "Redux"
+  ],
+  "description": "We are hiring a Frontend Developer. You will build and maintain production systems using Git, Tailwind CSS, HTML, React. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J006",
+  "family": "frontend",
+  "title": "Web Developer",
+  "companyName": "Lumen AI",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "Git",
+   "CSS",
+   "Responsive Design",
+   "Tailwind CSS",
+   "HTML",
+   "Jest"
+  ],
+  "description": "We are hiring a Web Developer. You will build and maintain production systems using Git, CSS, Responsive Design, Tailwind CSS. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J007",
+  "family": "frontend",
+  "title": "Web Developer",
+  "companyName": "Lumen AI",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "internship",
+  "requirements": [
+   "JS",
+   "ReactJS",
+   "TypeScript",
+   "Responsive Design",
+   "Jest",
+   "Redux",
+   "Git"
+  ],
+  "description": "We are hiring a Web Developer. You will build and maintain production systems using JavaScript, React, TypeScript, Responsive Design. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J008",
+  "family": "frontend",
+  "title": "UI Engineer",
+  "companyName": "Zenith Apps",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "full-time",
+  "requirements": [
+   "Jest",
+   "Redux",
+   "JS",
+   "ReactJS",
+   "CSS",
+   "TypeScript",
+   "Git"
+  ],
+  "description": "We are hiring a UI Engineer. You will build and maintain production systems using Jest, Redux, JavaScript, React. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J009",
+  "family": "frontend",
+  "title": "Web Developer",
+  "companyName": "NovaTech",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "Responsive Design",
+   "TypeScript",
+   "CSS",
+   "Git",
+   "Redux"
+  ],
+  "description": "We are hiring a Web Developer. You will build and maintain production systems using Responsive Design, TypeScript, CSS, Git. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J010",
+  "family": "frontend",
+  "title": "UI Engineer",
+  "companyName": "Kiran Systems",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "internship",
+  "requirements": [
+   "Jest",
+   "Tailwind CSS",
+   "Responsive Design",
+   "JavaScript",
+   "ReactJS",
+   "HTML"
+  ],
+  "description": "We are hiring a UI Engineer. You will build and maintain production systems using Jest, Tailwind CSS, Responsive Design, JS. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J011",
+  "family": "backend",
+  "title": "Node.js Engineer",
+  "companyName": "CodeCraft",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "Node.js",
+   "RESTful services",
+   "Express",
+   "Mongo",
+   "Git"
+  ],
+  "description": "We are hiring a Node.js Engineer. You will build and maintain production systems using NodeJS, REST APIs, Express, Mongo. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J012",
+  "family": "backend",
+  "title": "Backend Developer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "full-time",
+  "requirements": [
+   "Node.js",
+   "Express",
+   "Git",
+   "Mongo"
+  ],
+  "description": "We are hiring a Backend Developer. You will build and maintain production systems using NodeJS, Express, Git, Mongo. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J013",
+  "family": "backend",
+  "title": "Backend Developer",
+  "companyName": "NovaTech",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "internship",
+  "requirements": [
+   "Docker",
+   "Authentication",
+   "Redis",
+   "SQL",
+   "Git",
+   "RESTful services"
+  ],
+  "description": "We are hiring a Backend Developer. You will build and maintain production systems using Docker, Authentication, Redis, SQL. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J014",
+  "family": "backend",
+  "title": "API Developer",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "contract",
+  "requirements": [
+   "Express",
+   "NodeJS",
+   "PostgreSQL",
+   "Git",
+   "SQL",
+   "Redis"
+  ],
+  "description": "We are hiring a API Developer. You will build and maintain production systems using Express, NodeJS, PostgreSQL, Git. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J015",
+  "family": "backend",
+  "title": "Software Engineer (Backend)",
+  "companyName": "Datawave",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "Express",
+   "Node.js",
+   "Redis",
+   "Docker",
+   "SQL"
+  ],
+  "description": "We are hiring a Software Engineer (Backend). You will build and maintain production systems using Express, NodeJS, Redis, Docker. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J016",
+  "family": "backend",
+  "title": "Software Engineer (Backend)",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "Docker",
+   "Authentication",
+   "Git",
+   "SQL",
+   "REST APIs",
+   "Postgres"
+  ],
+  "description": "We are hiring a Software Engineer (Backend). You will build and maintain production systems using Docker, Authentication, Git, SQL. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J017",
+  "family": "backend",
+  "title": "Backend Developer",
+  "companyName": "Datawave",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "full-time",
+  "requirements": [
+   "Node.js",
+   "Express",
+   "Git",
+   "Docker",
+   "SQL"
+  ],
+  "description": "We are hiring a Backend Developer. You will build and maintain production systems using NodeJS, Express, Git, Docker. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J018",
+  "family": "backend",
+  "title": "Backend Developer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "contract",
+  "requirements": [
+   "Redis",
+   "Node.js",
+   "Express",
+   "Git",
+   "SQL",
+   "Mongo"
+  ],
+  "description": "We are hiring a Backend Developer. You will build and maintain production systems using Redis, Node.js, Express, Git. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J019",
+  "family": "backend",
+  "title": "API Developer",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "contract",
+  "requirements": [
+   "Redis",
+   "RESTful services",
+   "Docker",
+   "NodeJS",
+   "Postgres",
+   "Authentication",
+   "Express"
+  ],
+  "description": "We are hiring a API Developer. You will build and maintain production systems using Redis, REST APIs, Docker, Node.js. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J020",
+  "family": "backend",
+  "title": "Node.js Engineer",
+  "companyName": "Orbit Soft",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "full-time",
+  "requirements": [
+   "Authentication",
+   "Mongo",
+   "Git",
+   "Node.js",
+   "Redis",
+   "Docker"
+  ],
+  "description": "We are hiring a Node.js Engineer. You will build and maintain production systems using Authentication, MongoDB, Git, Node.js. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J021",
+  "family": "data",
+  "title": "Data Scientist",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "Python",
+   "Machine Learning",
+   "Pandas",
+   "Deep Learning",
+   "Data Visualization",
+   "NumPy",
+   "Statistics"
+  ],
+  "description": "We are hiring a Data Scientist. You will build and maintain production systems using Python, Machine Learning, Pandas, Deep Learning. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J022",
+  "family": "data",
+  "title": "NLP Engineer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "contract",
+  "requirements": [
+   "Statistics",
+   "Scikit-learn",
+   "Deep Learning",
+   "NumPy"
+  ],
+  "description": "We are hiring a NLP Engineer. You will build and maintain production systems using Statistics, Scikit-learn, Deep Learning, NumPy. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J023",
+  "family": "data",
+  "title": "Data Scientist",
+  "companyName": "NovaTech",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "contract",
+  "requirements": [
+   "NumPy",
+   "Deep Learning",
+   "ML",
+   "SQL",
+   "Data Visualization"
+  ],
+  "description": "We are hiring a Data Scientist. You will build and maintain production systems using NumPy, Deep Learning, Machine Learning, SQL. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J024",
+  "family": "data",
+  "title": "Data Scientist",
+  "companyName": "Datawave",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "full-time",
+  "requirements": [
+   "NumPy",
+   "Machine Learning",
+   "Deep Learning",
+   "Pandas"
+  ],
+  "description": "We are hiring a Data Scientist. You will build and maintain production systems using NumPy, Machine Learning, Deep Learning, Pandas. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J025",
+  "family": "data",
+  "title": "Data Scientist",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "internship",
+  "requirements": [
+   "Pandas",
+   "Statistics",
+   "Python",
+   "NLP"
+  ],
+  "description": "We are hiring a Data Scientist. You will build and maintain production systems using Pandas, Statistics, Python, NLP. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J026",
+  "family": "data",
+  "title": "Data Analyst",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "full-time",
+  "requirements": [
+   "NumPy",
+   "NLP",
+   "Pandas",
+   "SQL",
+   "Data Visualization",
+   "Machine Learning",
+   "Statistics"
+  ],
+  "description": "We are hiring a Data Analyst. You will build and maintain production systems using NumPy, NLP, Pandas, SQL. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J027",
+  "family": "data",
+  "title": "Data Scientist",
+  "companyName": "Orbit Soft",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "full-time",
+  "requirements": [
+   "Machine Learning",
+   "Python",
+   "Scikit-learn",
+   "Statistics",
+   "SQL"
+  ],
+  "description": "We are hiring a Data Scientist. You will build and maintain production systems using Machine Learning, Python, Scikit-learn, Statistics. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J028",
+  "family": "data",
+  "title": "Data Analyst",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "internship",
+  "requirements": [
+   "Pandas",
+   "Deep Learning",
+   "NumPy",
+   "SQL"
+  ],
+  "description": "We are hiring a Data Analyst. You will build and maintain production systems using Pandas, Deep Learning, NumPy, SQL. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J029",
+  "family": "data",
+  "title": "Data Scientist",
+  "companyName": "Orbit Soft",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "internship",
+  "requirements": [
+   "Scikit-learn",
+   "Data Visualization",
+   "NumPy",
+   "Pandas",
+   "Deep Learning",
+   "NLP"
+  ],
+  "description": "We are hiring a Data Scientist. You will build and maintain production systems using Scikit-learn, Data Visualization, NumPy, Pandas. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J030",
+  "family": "data",
+  "title": "NLP Engineer",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "full-time",
+  "requirements": [
+   "NumPy",
+   "Pandas",
+   "Machine Learning",
+   "Python"
+  ],
+  "description": "We are hiring a NLP Engineer. You will build and maintain production systems using NumPy, Pandas, ML, Python. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J031",
+  "family": "devops",
+  "title": "Platform Engineer",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "internship",
+  "requirements": [
+   "Linux",
+   "Python",
+   "Azure",
+   "Git",
+   "AWS",
+   "CI/CD",
+   "Docker"
+  ],
+  "description": "We are hiring a Platform Engineer. You will build and maintain production systems using Linux, Python, Azure, Git. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J032",
+  "family": "devops",
+  "title": "DevOps Engineer",
+  "companyName": "Orbit Soft",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "K8s",
+   "Python",
+   "CI/CD",
+   "Azure",
+   "Docker",
+   "AWS"
+  ],
+  "description": "We are hiring a DevOps Engineer. You will build and maintain production systems using Kubernetes, Python, CI/CD, Azure. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J033",
+  "family": "devops",
+  "title": "Site Reliability Engineer",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "full-time",
+  "requirements": [
+   "CI/CD",
+   "AWS",
+   "Monitoring",
+   "K8s",
+   "Terraform"
+  ],
+  "description": "We are hiring a Site Reliability Engineer. You will build and maintain production systems using CI/CD, AWS, Monitoring, Kubernetes. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J034",
+  "family": "devops",
+  "title": "Cloud Engineer",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "full-time",
+  "requirements": [
+   "Azure",
+   "Linux",
+   "Docker",
+   "K8s"
+  ],
+  "description": "We are hiring a Cloud Engineer. You will build and maintain production systems using Azure, Linux, Docker, Kubernetes. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J035",
+  "family": "devops",
+  "title": "Site Reliability Engineer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "internship",
+  "requirements": [
+   "Python",
+   "Terraform",
+   "Docker",
+   "Azure",
+   "Linux",
+   "Monitoring",
+   "Kubernetes"
+  ],
+  "description": "We are hiring a Site Reliability Engineer. You will build and maintain production systems using Python, Terraform, Docker, Azure. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J036",
+  "family": "devops",
+  "title": "Site Reliability Engineer",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "internship",
+  "requirements": [
+   "Git",
+   "Docker",
+   "Terraform",
+   "Azure",
+   "Kubernetes",
+   "AWS"
+  ],
+  "description": "We are hiring a Site Reliability Engineer. You will build and maintain production systems using Git, Docker, Terraform, Azure. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J037",
+  "family": "devops",
+  "title": "Platform Engineer",
+  "companyName": "Zenith Apps",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "contract",
+  "requirements": [
+   "Terraform",
+   "AWS",
+   "Docker",
+   "Monitoring",
+   "CI/CD"
+  ],
+  "description": "We are hiring a Platform Engineer. You will build and maintain production systems using Terraform, AWS, Docker, Monitoring. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J038",
+  "family": "devops",
+  "title": "Site Reliability Engineer",
+  "companyName": "Zenith Apps",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "contract",
+  "requirements": [
+   "Python",
+   "Docker",
+   "Kubernetes",
+   "Azure",
+   "Git",
+   "Terraform",
+   "AWS"
+  ],
+  "description": "We are hiring a Site Reliability Engineer. You will build and maintain production systems using Python, Docker, K8s, Azure. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J039",
+  "family": "devops",
+  "title": "Cloud Engineer",
+  "companyName": "Lumen AI",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "full-time",
+  "requirements": [
+   "Docker",
+   "CI/CD",
+   "Azure",
+   "Python"
+  ],
+  "description": "We are hiring a Cloud Engineer. You will build and maintain production systems using Docker, CI/CD, Azure, Python. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J040",
+  "family": "devops",
+  "title": "DevOps Engineer",
+  "companyName": "NovaTech",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "full-time",
+  "requirements": [
+   "K8s",
+   "Docker",
+   "Azure",
+   "AWS",
+   "CI/CD",
+   "Python",
+   "Git"
+  ],
+  "description": "We are hiring a DevOps Engineer. You will build and maintain production systems using Kubernetes, Docker, Azure, AWS. 1+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J041",
+  "family": "mobile",
+  "title": "Flutter Developer",
+  "companyName": "Lumen AI",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "internship",
+  "requirements": [
+   "Git",
+   "Android",
+   "JavaScript",
+   "React Native"
+  ],
+  "description": "We are hiring a Flutter Developer. You will build and maintain production systems using Git, Android, JavaScript, React Native. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J042",
+  "family": "mobile",
+  "title": "Flutter Developer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "full-time",
+  "requirements": [
+   "Android",
+   "RESTful services",
+   "JavaScript",
+   "React Native",
+   "Firebase"
+  ],
+  "description": "We are hiring a Flutter Developer. You will build and maintain production systems using Android, REST APIs, JavaScript, React Native. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J043",
+  "family": "mobile",
+  "title": "React Native Developer",
+  "companyName": "CodeCraft",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "contract",
+  "requirements": [
+   "Kotlin",
+   "RESTful services",
+   "Swift",
+   "React Native"
+  ],
+  "description": "We are hiring a React Native Developer. You will build and maintain production systems using Kotlin, REST APIs, Swift, React Native. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J044",
+  "family": "mobile",
+  "title": "Flutter Developer",
+  "companyName": "Lumen AI",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "full-time",
+  "requirements": [
+   "Kotlin",
+   "Android",
+   "Firebase",
+   "React Native",
+   "iOS",
+   "Swift",
+   "Flutter"
+  ],
+  "description": "We are hiring a Flutter Developer. You will build and maintain production systems using Kotlin, Android, Firebase, React Native. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J045",
+  "family": "mobile",
+  "title": "Mobile App Developer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "full-time",
+  "requirements": [
+   "Git",
+   "Swift",
+   "Android",
+   "Kotlin",
+   "Firebase",
+   "iOS"
+  ],
+  "description": "We are hiring a Mobile App Developer. You will build and maintain production systems using Git, Swift, Android, Kotlin. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J046",
+  "family": "mobile",
+  "title": "Flutter Developer",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "Flutter",
+   "iOS",
+   "Firebase",
+   "Swift",
+   "Git",
+   "React Native"
+  ],
+  "description": "We are hiring a Flutter Developer. You will build and maintain production systems using Flutter, iOS, Firebase, Swift. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J047",
+  "family": "mobile",
+  "title": "Android Developer",
+  "companyName": "Datawave",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "contract",
+  "requirements": [
+   "Android",
+   "Swift",
+   "iOS",
+   "React Native",
+   "Kotlin"
+  ],
+  "description": "We are hiring a Android Developer. You will build and maintain production systems using Android, Swift, iOS, React Native. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J048",
+  "family": "mobile",
+  "title": "React Native Developer",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "full-time",
+  "requirements": [
+   "iOS",
+   "JS",
+   "Swift",
+   "React Native"
+  ],
+  "description": "We are hiring a React Native Developer. You will build and maintain production systems using iOS, JavaScript, Swift, React Native. 1+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J049",
+  "family": "mobile",
+  "title": "Mobile App Developer",
+  "companyName": "Lumen AI",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "internship",
+  "requirements": [
+   "JavaScript",
+   "REST APIs",
+   "Firebase",
+   "React Native",
+   "Swift",
+   "iOS",
+   "Flutter"
+  ],
+  "description": "We are hiring a Mobile App Developer. You will build and maintain production systems using JS, RESTful services, Firebase, React Native. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J050",
+  "family": "mobile",
+  "title": "Android Developer",
+  "companyName": "BlueRiver Labs",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "internship",
+  "requirements": [
+   "Android",
+   "Kotlin",
+   "JS",
+   "REST APIs",
+   "iOS",
+   "Git",
+   "Flutter"
+  ],
+  "description": "We are hiring a Android Developer. You will build and maintain production systems using Android, Kotlin, JavaScript, RESTful services. 1+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J051",
+  "family": "qa",
+  "title": "Quality Analyst",
+  "companyName": "NovaTech",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "contract",
+  "requirements": [
+   "Test Automation",
+   "Manual Testing",
+   "Git",
+   "Postman",
+   "Selenium",
+   "SQL"
+  ],
+  "description": "We are hiring a Quality Analyst. You will build and maintain production systems using Test Automation, Manual Testing, Git, Postman. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J052",
+  "family": "qa",
+  "title": "Quality Analyst",
+  "companyName": "Zenith Apps",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "contract",
+  "requirements": [
+   "Agile",
+   "Test Automation",
+   "Manual Testing",
+   "SQL",
+   "Jest",
+   "Selenium",
+   "Cypress"
+  ],
+  "description": "We are hiring a Quality Analyst. You will build and maintain production systems using Agile, Test Automation, Manual Testing, SQL. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J053",
+  "family": "qa",
+  "title": "QA Engineer",
+  "companyName": "Datawave",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "full-time",
+  "requirements": [
+   "Test Automation",
+   "Agile",
+   "Selenium",
+   "SQL",
+   "Postman"
+  ],
+  "description": "We are hiring a QA Engineer. You will build and maintain production systems using Test Automation, Agile, Selenium, SQL. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J054",
+  "family": "qa",
+  "title": "Test Automation Engineer",
+  "companyName": "Orbit Soft",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "Git",
+   "SQL",
+   "Jest",
+   "Test Automation",
+   "Selenium",
+   "CI/CD"
+  ],
+  "description": "We are hiring a Test Automation Engineer. You will build and maintain production systems using Git, SQL, Jest, Test Automation. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J055",
+  "family": "qa",
+  "title": "Test Automation Engineer",
+  "companyName": "Orbit Soft",
+  "category": "Technology",
+  "location": "Bengaluru",
+  "employmentType": "full-time",
+  "requirements": [
+   "Agile",
+   "Test Automation",
+   "CI/CD",
+   "SQL",
+   "Git",
+   "Jest"
+  ],
+  "description": "We are hiring a Test Automation Engineer. You will build and maintain production systems using Agile, Test Automation, CI/CD, SQL. 2+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J056",
+  "family": "qa",
+  "title": "QA Engineer",
+  "companyName": "NovaTech",
+  "category": "Technology",
+  "location": "Remote",
+  "employmentType": "internship",
+  "requirements": [
+   "Test Automation",
+   "CI/CD",
+   "SQL",
+   "Jest",
+   "Manual Testing",
+   "Selenium",
+   "Git"
+  ],
+  "description": "We are hiring a QA Engineer. You will build and maintain production systems using Test Automation, CI/CD, SQL, Jest. 5+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J057",
+  "family": "qa",
+  "title": "QA Engineer",
+  "companyName": "CloudNest",
+  "category": "Technology",
+  "location": "Pune",
+  "employmentType": "contract",
+  "requirements": [
+   "Selenium",
+   "Jest",
+   "Agile",
+   "Git",
+   "Manual Testing",
+   "Postman",
+   "Test Automation"
+  ],
+  "description": "We are hiring a QA Engineer. You will build and maintain production systems using Selenium, Jest, Agile, Git. 3+ years of experience required. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J058",
+  "family": "qa",
+  "title": "SDET",
+  "companyName": "Pixel Forge",
+  "category": "Technology",
+  "location": "Visakhapatnam",
+  "employmentType": "full-time",
+  "requirements": [
+   "Jest",
+   "SQL",
+   "Test Automation",
+   "Postman",
+   "Selenium",
+   "CI/CD"
+  ],
+  "description": "We are hiring a SDET. You will build and maintain production systems using Jest, SQL, Test Automation, Postman. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J059",
+  "family": "qa",
+  "title": "Quality Analyst",
+  "companyName": "CodeCraft",
+  "category": "Technology",
+  "location": "Hyderabad",
+  "employmentType": "full-time",
+  "requirements": [
+   "Agile",
+   "Git",
+   "Cypress",
+   "CI/CD",
+   "Jest",
+   "Postman",
+   "Manual Testing"
+  ],
+  "description": "We are hiring a Quality Analyst. You will build and maintain production systems using Agile, Git, Cypress, CI/CD. Freshers are welcome. Strong teamwork and clear communication expected."
+ },
+ {
+  "id": "J060",
+  "family": "qa",
+  "title": "Quality Analyst",
+  "companyName": "CodeCraft",
+  "category": "Technology",
+  "location": "Chennai",
+  "employmentType": "full-time",
+  "requirements": [
+   "Test Automation",
+   "Selenium",
+   "Cypress",
+   "Jest",
+   "Git",
+   "Agile"
+  ],
+  "description": "We are hiring a Quality Analyst. You will build and maintain production systems using Test Automation, Selenium, Cypress, Jest. 1+ years of experience required. Strong teamwork and clear communication expected."
+ }
+]

@@ -1,0 +1,128 @@
+occupation_id,occupation_title,skill_id,skill_label,relationship_type,importance_level,data_type
+OCC001,Python Developer,SK052,Python,typically_required,High,synthetic_reference
+OCC001,Python Developer,SK060,SQL,typically_required,Medium,synthetic_reference
+OCC001,Python Developer,SK017,Django,typically_required,High,synthetic_reference
+OCC001,Python Developer,SK021,FastAPI,typically_required,High,synthetic_reference
+OCC001,Python Developer,SK053,REST APIs,typically_required,High,synthetic_reference
+OCC001,Python Developer,SK024,Git,typically_required,Medium,synthetic_reference
+OCC001,Python Developer,SK018,Docker,typically_required,High,synthetic_reference
+OCC001,Python Developer,SK075,Unit Testing,typically_required,High,synthetic_reference
+OCC002,Data Analyst,SK060,SQL,typically_required,High,synthetic_reference
+OCC002,Data Analyst,SK052,Python,typically_required,Medium,synthetic_reference
+OCC002,Data Analyst,SK019,Excel,typically_required,High,synthetic_reference
+OCC002,Data Analyst,SK047,Power BI,typically_required,High,synthetic_reference
+OCC002,Data Analyst,SK066,Statistics,typically_required,Medium,synthetic_reference
+OCC002,Data Analyst,SK015,Data Visualization,typically_required,High,synthetic_reference
+OCC002,Data Analyst,SK045,Pandas,typically_required,High,synthetic_reference
+OCC003,Machine Learning Engineer,SK052,Python,typically_required,Medium,synthetic_reference
+OCC003,Machine Learning Engineer,SK037,Machine Learning,typically_required,High,synthetic_reference
+OCC003,Machine Learning Engineer,SK061,Scikit-learn,typically_required,High,synthetic_reference
+OCC003,Machine Learning Engineer,SK068,TensorFlow,typically_required,Medium,synthetic_reference
+OCC003,Machine Learning Engineer,SK051,PyTorch,typically_required,Medium,synthetic_reference
+OCC003,Machine Learning Engineer,SK060,SQL,typically_required,High,synthetic_reference
+OCC003,Machine Learning Engineer,SK066,Statistics,typically_required,High,synthetic_reference
+OCC004,Frontend Developer,SK032,JavaScript,typically_required,Medium,synthetic_reference
+OCC004,Frontend Developer,SK054,React,typically_required,Medium,synthetic_reference
+OCC004,Frontend Developer,SK027,HTML,typically_required,High,synthetic_reference
+OCC004,Frontend Developer,SK009,CSS,typically_required,High,synthetic_reference
+OCC004,Frontend Developer,SK072,TypeScript,typically_required,High,synthetic_reference
+OCC004,Frontend Developer,SK024,Git,typically_required,High,synthetic_reference
+OCC004,Frontend Developer,SK053,REST APIs,typically_required,High,synthetic_reference
+OCC005,Backend Developer,SK031,Java,typically_required,Medium,synthetic_reference
+OCC005,Backend Developer,SK064,Spring Boot,typically_required,Medium,synthetic_reference
+OCC005,Backend Developer,SK060,SQL,typically_required,Medium,synthetic_reference
+OCC005,Backend Developer,SK053,REST APIs,typically_required,Medium,synthetic_reference
+OCC005,Backend Developer,SK018,Docker,typically_required,Medium,synthetic_reference
+OCC005,Backend Developer,SK024,Git,typically_required,Medium,synthetic_reference
+OCC005,Backend Developer,SK039,Microservices,typically_required,High,synthetic_reference
+OCC006,Full Stack Developer,SK032,JavaScript,typically_required,High,synthetic_reference
+OCC006,Full Stack Developer,SK054,React,typically_required,Medium,synthetic_reference
+OCC006,Full Stack Developer,SK044,Node.js,typically_required,Medium,synthetic_reference
+OCC006,Full Stack Developer,SK020,Express.js,typically_required,Medium,synthetic_reference
+OCC006,Full Stack Developer,SK040,MongoDB,typically_required,Medium,synthetic_reference
+OCC006,Full Stack Developer,SK027,HTML,typically_required,Medium,synthetic_reference
+OCC006,Full Stack Developer,SK009,CSS,typically_required,High,synthetic_reference
+OCC007,DevOps Engineer,SK036,Linux,typically_required,High,synthetic_reference
+OCC007,DevOps Engineer,SK002,AWS,typically_required,Medium,synthetic_reference
+OCC007,DevOps Engineer,SK018,Docker,typically_required,Medium,synthetic_reference
+OCC007,DevOps Engineer,SK035,Kubernetes,typically_required,Medium,synthetic_reference
+OCC007,DevOps Engineer,SK008,CI/CD,typically_required,Medium,synthetic_reference
+OCC007,DevOps Engineer,SK052,Python,typically_required,Medium,synthetic_reference
+OCC007,DevOps Engineer,SK069,Terraform,typically_required,High,synthetic_reference
+OCC008,UI/UX Designer,SK022,Figma,typically_required,Medium,synthetic_reference
+OCC008,UI/UX Designer,SK077,Wireframing,typically_required,High,synthetic_reference
+OCC008,UI/UX Designer,SK050,Prototyping,typically_required,High,synthetic_reference
+OCC008,UI/UX Designer,SK076,User Research,typically_required,High,synthetic_reference
+OCC008,UI/UX Designer,SK073,UI Design,typically_required,Medium,synthetic_reference
+OCC008,UI/UX Designer,SK074,UX Design,typically_required,Medium,synthetic_reference
+OCC009,Cybersecurity Analyst,SK042,Network Security,typically_required,Medium,synthetic_reference
+OCC009,Cybersecurity Analyst,SK036,Linux,typically_required,High,synthetic_reference
+OCC009,Cybersecurity Analyst,SK059,SIEM,typically_required,Medium,synthetic_reference
+OCC009,Cybersecurity Analyst,SK029,Incident Response,typically_required,Medium,synthetic_reference
+OCC009,Cybersecurity Analyst,SK052,Python,typically_required,Medium,synthetic_reference
+OCC009,Cybersecurity Analyst,SK056,Risk Assessment,typically_required,High,synthetic_reference
+OCC010,Cloud Engineer,SK002,AWS,typically_required,Medium,synthetic_reference
+OCC010,Cloud Engineer,SK006,Azure,typically_required,Medium,synthetic_reference
+OCC010,Cloud Engineer,SK036,Linux,typically_required,High,synthetic_reference
+OCC010,Cloud Engineer,SK018,Docker,typically_required,High,synthetic_reference
+OCC010,Cloud Engineer,SK035,Kubernetes,typically_required,Medium,synthetic_reference
+OCC010,Cloud Engineer,SK069,Terraform,typically_required,High,synthetic_reference
+OCC010,Cloud Engineer,SK043,Networking,typically_required,Medium,synthetic_reference
+OCC011,Java Developer,SK031,Java,typically_required,Medium,synthetic_reference
+OCC011,Java Developer,SK064,Spring Boot,typically_required,Medium,synthetic_reference
+OCC011,Java Developer,SK060,SQL,typically_required,High,synthetic_reference
+OCC011,Java Developer,SK028,Hibernate,typically_required,High,synthetic_reference
+OCC011,Java Developer,SK053,REST APIs,typically_required,Medium,synthetic_reference
+OCC011,Java Developer,SK024,Git,typically_required,Medium,synthetic_reference
+OCC011,Java Developer,SK030,JUnit,typically_required,High,synthetic_reference
+OCC012,QA Engineer,SK038,Manual Testing,typically_required,Medium,synthetic_reference
+OCC012,QA Engineer,SK062,Selenium,typically_required,High,synthetic_reference
+OCC012,QA Engineer,SK052,Python,typically_required,Medium,synthetic_reference
+OCC012,QA Engineer,SK070,Test Cases,typically_required,High,synthetic_reference
+OCC012,QA Engineer,SK001,API Testing,typically_required,Medium,synthetic_reference
+OCC012,QA Engineer,SK033,Jira,typically_required,Medium,synthetic_reference
+OCC013,Business Analyst,SK055,Requirements Gathering,typically_required,Medium,synthetic_reference
+OCC013,Business Analyst,SK060,SQL,typically_required,Medium,synthetic_reference
+OCC013,Business Analyst,SK019,Excel,typically_required,High,synthetic_reference
+OCC013,Business Analyst,SK048,Process Mapping,typically_required,High,synthetic_reference
+OCC013,Business Analyst,SK065,Stakeholder Management,typically_required,High,synthetic_reference
+OCC013,Business Analyst,SK047,Power BI,typically_required,High,synthetic_reference
+OCC014,Database Administrator,SK060,SQL,typically_required,Medium,synthetic_reference
+OCC014,Database Administrator,SK046,PostgreSQL,typically_required,High,synthetic_reference
+OCC014,Database Administrator,SK041,MySQL,typically_required,Medium,synthetic_reference
+OCC014,Database Administrator,SK016,Database Design,typically_required,Medium,synthetic_reference
+OCC014,Database Administrator,SK007,Backup and Recovery,typically_required,Medium,synthetic_reference
+OCC014,Database Administrator,SK036,Linux,typically_required,Medium,synthetic_reference
+OCC015,Android Developer,SK034,Kotlin,typically_required,High,synthetic_reference
+OCC015,Android Developer,SK031,Java,typically_required,Medium,synthetic_reference
+OCC015,Android Developer,SK005,Android SDK,typically_required,High,synthetic_reference
+OCC015,Android Developer,SK053,REST APIs,typically_required,High,synthetic_reference
+OCC015,Android Developer,SK023,Firebase,typically_required,High,synthetic_reference
+OCC015,Android Developer,SK024,Git,typically_required,High,synthetic_reference
+OCC016,iOS Developer,SK067,Swift,typically_required,High,synthetic_reference
+OCC016,iOS Developer,SK079,iOS SDK,typically_required,High,synthetic_reference
+OCC016,iOS Developer,SK078,Xcode,typically_required,Medium,synthetic_reference
+OCC016,iOS Developer,SK053,REST APIs,typically_required,Medium,synthetic_reference
+OCC016,iOS Developer,SK014,Core Data,typically_required,High,synthetic_reference
+OCC016,iOS Developer,SK024,Git,typically_required,Medium,synthetic_reference
+OCC017,Product Manager,SK049,Product Strategy,typically_required,High,synthetic_reference
+OCC017,Product Manager,SK057,Roadmapping,typically_required,High,synthetic_reference
+OCC017,Product Manager,SK003,Agile,typically_required,High,synthetic_reference
+OCC017,Product Manager,SK004,Analytics,typically_required,High,synthetic_reference
+OCC017,Product Manager,SK065,Stakeholder Management,typically_required,High,synthetic_reference
+OCC017,Product Manager,SK076,User Research,typically_required,Medium,synthetic_reference
+OCC018,HR Analyst,SK019,Excel,typically_required,High,synthetic_reference
+OCC018,HR Analyst,SK026,HR Analytics,typically_required,Medium,synthetic_reference
+OCC018,HR Analyst,SK015,Data Visualization,typically_required,Medium,synthetic_reference
+OCC018,HR Analyst,SK012,Communication,typically_required,Medium,synthetic_reference
+OCC018,HR Analyst,SK047,Power BI,typically_required,Medium,synthetic_reference
+OCC019,Digital Marketing Specialist,SK058,SEO,typically_required,Medium,synthetic_reference
+OCC019,Digital Marketing Specialist,SK025,Google Analytics,typically_required,Medium,synthetic_reference
+OCC019,Digital Marketing Specialist,SK013,Content Marketing,typically_required,High,synthetic_reference
+OCC019,Digital Marketing Specialist,SK063,Social Media,typically_required,Medium,synthetic_reference
+OCC019,Digital Marketing Specialist,SK010,Campaign Management,typically_required,High,synthetic_reference
+OCC020,Network Engineer,SK043,Networking,typically_required,High,synthetic_reference
+OCC020,Network Engineer,SK011,Cisco,typically_required,High,synthetic_reference
+OCC020,Network Engineer,SK036,Linux,typically_required,Medium,synthetic_reference
+OCC020,Network Engineer,SK042,Network Security,typically_required,Medium,synthetic_reference
+OCC020,Network Engineer,SK071,Troubleshooting,typically_required,High,synthetic_reference

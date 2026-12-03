@@ -1,0 +1,67 @@
+diff -ruN a/frontend/src/components/common/Navbar.jsx b/frontend/src/components/common/Navbar.jsx
+--- a/frontend/src/components/common/Navbar.jsx	2026-11-20 02:06:19.996295314 +0000
++++ b/frontend/src/components/common/Navbar.jsx	2026-11-20 02:06:19.997162091 +0000
+@@ -31,6 +31,7 @@
+     { to: '/candidate/profile', label: 'Profile' },
+     { to: '/candidate/career-tools', label: 'Career Tools' },
+     { to: '/candidate/github-analysis', label: 'GitHub AI' },
++    { to: '/candidate/mock-interview', label: 'Mock Interview' },
+     { to: '/candidate/messages', label: 'Messages' },
+   ];
+ 
+diff -ruN a/frontend/src/components/recruiter/PipelineBoard.jsx b/frontend/src/components/recruiter/PipelineBoard.jsx
+--- a/frontend/src/components/recruiter/PipelineBoard.jsx	2026-11-20 02:06:20.001789488 +0000
++++ b/frontend/src/components/recruiter/PipelineBoard.jsx	2026-11-20 02:06:20.002624881 +0000
+@@ -2,6 +2,8 @@
+ import toast from 'react-hot-toast';
+ import { updateApplicationStatus } from '../../api/application.api';
+ import api from '../../api/axiosInstance';
++import RecruiterInterviewPanel from '../../modules/interview/RecruiterInterviewPanel';
++import { formatDateTime } from '../../utils/formatDate';
+ 
+ const STATUSES = [
+   'applied',
+@@ -125,6 +127,22 @@
+               </button>
+             </div>
+ 
++            {app.status === 'interview_scheduled' && app.interview?.date && (
++              <p className="mt-3 text-sm text-slate-600">
++                Interview: <strong>{formatDateTime(app.interview.date)}</strong>
++                {app.interview.meetingLink && (
++                  <>
++                    {' · '}
++                    <a href={app.interview.meetingLink} target="_blank" rel="noreferrer" className="text-brand-600 hover:underline">
++                      Meeting link
++                    </a>
++                  </>
++                )}
++              </p>
++            )}
++
++            <RecruiterInterviewPanel application={app} />
++
+             {assessment && (
+               <div className="mt-5 border-t border-slate-200 pt-4 space-y-4">
+                 <h4 className="font-semibold text-ink">
+diff -ruN a/frontend/src/routes/AppRouter.jsx b/frontend/src/routes/AppRouter.jsx
+--- a/frontend/src/routes/AppRouter.jsx	2026-11-20 02:06:19.990869882 +0000
++++ b/frontend/src/routes/AppRouter.jsx	2026-11-20 02:06:19.991892902 +0000
+@@ -15,6 +15,8 @@
+ import GithubAnalysis from '../pages/candidate/GithubAnalysis';
+ import JobSearch from '../pages/candidate/JobSearch';
+ import Network from '../pages/common/Network';
++import MockInterviewPage from '../modules/interview/MockInterviewPage';
++import TakeInterviewPage from '../modules/interview/TakeInterviewPage';
+ 
+ import RecruiterDashboard from '../pages/recruiter/Dashboard';
+ import PostJob from '../pages/recruiter/PostJob';
+@@ -45,6 +47,8 @@
+           <Route path="/candidate/career-tools" element={<CandidateCareerTools />} />
+           <Route path="/candidate/messages" element={<CandidateMessages />} />
+           <Route path="/candidate/github-analysis" element={<GithubAnalysis />} />
++          <Route path="/candidate/mock-interview" element={<MockInterviewPage />} />
++          <Route path="/candidate/ai-interview/:id" element={<TakeInterviewPage />} />
+         </Route>
+ 
+         <Route element={<RoleGuard allowedRoles={['recruiter']} />}>

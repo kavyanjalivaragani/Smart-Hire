@@ -1,0 +1,2001 @@
+[
+ {
+  "id": "C001",
+  "family": "frontend",
+  "name": "Seed Candidate 1",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a UI Engineer",
+  "skills": [
+   "JS",
+   "ReactJS",
+   "TypeScript",
+   "HTML",
+   "Git",
+   "CSS",
+   "Redux",
+   "Jest",
+   "K8s",
+   "Node.js"
+  ],
+  "resumeText": "UI Engineer with 1 years of experience. Worked on projects using JavaScript, ReactJS, TypeScript, HTML, Git. Also familiar with CSS, Redux, Jest, Kubernetes, NodeJS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C002",
+  "family": "frontend",
+  "name": "Seed Candidate 2",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Frontend Developer",
+  "skills": [
+   "JavaScript",
+   "ReactJS",
+   "HTML",
+   "CSS",
+   "TypeScript",
+   "Redux"
+  ],
+  "resumeText": "Frontend Developer with 8 years of experience. Worked on projects using JavaScript, React, HTML, CSS, TypeScript. Also familiar with Redux. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C003",
+  "family": "frontend",
+  "name": "Seed Candidate 3",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a React Developer",
+  "skills": [
+   "Redux",
+   "JS",
+   "Responsive Design",
+   "ReactJS",
+   "CSS",
+   "Tailwind CSS",
+   "HTML",
+   "Git"
+  ],
+  "resumeText": "React Developer with 8 years of experience. Worked on projects using Redux, JavaScript, Responsive Design, React, CSS. Also familiar with Tailwind CSS, HTML, Git. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C004",
+  "family": "frontend",
+  "name": "Seed Candidate 4",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "JavaScript",
+   "HTML",
+   "Responsive Design",
+   "CSS",
+   "Tailwind CSS",
+   "TypeScript",
+   "Git",
+   "React"
+  ],
+  "resumeText": "Web Developer with 8 years of experience. Worked on projects using JavaScript, HTML, Responsive Design, CSS, Tailwind CSS. Also familiar with TypeScript, Git, ReactJS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C005",
+  "family": "frontend",
+  "name": "Seed Candidate 5",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "ReactJS",
+   "Redux",
+   "HTML",
+   "Git"
+  ],
+  "resumeText": "Web Developer with 2 years of experience. Worked on projects using React, Redux, HTML, Git. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C006",
+  "family": "frontend",
+  "name": "Seed Candidate 6",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "Tailwind CSS",
+   "ReactJS",
+   "JS",
+   "TypeScript",
+   "Git",
+   "HTML",
+   "Test Automation",
+   "Kotlin"
+  ],
+  "resumeText": "Web Developer with 2 years of experience. Worked on projects using Tailwind CSS, React, JavaScript, TypeScript, Git. Also familiar with HTML, Test Automation, Kotlin. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C007",
+  "family": "frontend",
+  "name": "Seed Candidate 7",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "TypeScript",
+   "React",
+   "Redux",
+   "Jest",
+   "HTML",
+   "JavaScript",
+   "CSS",
+   "Responsive Design"
+  ],
+  "resumeText": "Web Developer with 1 years of experience. Worked on projects using TypeScript, ReactJS, Redux, Jest, HTML. Also familiar with JS, CSS, Responsive Design. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C008",
+  "family": "frontend",
+  "name": "Seed Candidate 8",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "TypeScript",
+   "CSS",
+   "Redux",
+   "HTML",
+   "ReactJS",
+   "Git"
+  ],
+  "resumeText": "Web Developer with 4 years of experience. Worked on projects using TypeScript, CSS, Redux, HTML, React. Also familiar with Git. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C009",
+  "family": "frontend",
+  "name": "Seed Candidate 9",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "Responsive Design",
+   "Jest",
+   "JS",
+   "Git",
+   "CSS",
+   "Redux",
+   "NodeJS",
+   "Android"
+  ],
+  "resumeText": "Web Developer with 9 years of experience. Worked on projects using Responsive Design, Jest, JS, Git, CSS. Also familiar with Redux, Node.js, Android. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C010",
+  "family": "frontend",
+  "name": "Seed Candidate 10",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a UI Engineer",
+  "skills": [
+   "Tailwind CSS",
+   "CSS",
+   "Git",
+   "HTML",
+   "Responsive Design",
+   "Jest"
+  ],
+  "resumeText": "UI Engineer with 8 years of experience. Worked on projects using Tailwind CSS, CSS, Git, HTML, Responsive Design. Also familiar with Jest. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C011",
+  "family": "frontend",
+  "name": "Seed Candidate 11",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Jest",
+   "HTML",
+   "Git",
+   "Redux",
+   "Tailwind CSS",
+   "Cypress",
+   "AWS"
+  ],
+  "resumeText": "Web Developer with 5 years of experience. Worked on projects using TypeScript, JavaScript, React, Jest, HTML. Also familiar with Git, Redux, Tailwind CSS, Cypress, AWS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C012",
+  "family": "frontend",
+  "name": "Seed Candidate 12",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Frontend Developer",
+  "skills": [
+   "JS",
+   "Git",
+   "Redux",
+   "Responsive Design",
+   "TypeScript",
+   "ReactJS",
+   "HTML",
+   "Statistics",
+   "Python"
+  ],
+  "resumeText": "Frontend Developer with 9 years of experience. Worked on projects using JS, Git, Redux, Responsive Design, TypeScript. Also familiar with ReactJS, HTML, Statistics, Python. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C013",
+  "family": "frontend",
+  "name": "Seed Candidate 13",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a UI Engineer",
+  "skills": [
+   "TypeScript",
+   "CSS",
+   "Responsive Design",
+   "Tailwind CSS"
+  ],
+  "resumeText": "UI Engineer with 6 years of experience. Worked on projects using TypeScript, CSS, Responsive Design, Tailwind CSS. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C014",
+  "family": "frontend",
+  "name": "Seed Candidate 14",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a React Developer",
+  "skills": [
+   "JavaScript",
+   "HTML",
+   "Responsive Design",
+   "TypeScript",
+   "Redux"
+  ],
+  "resumeText": "React Developer with 6 years of experience. Worked on projects using JavaScript, HTML, Responsive Design, TypeScript, Redux. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C015",
+  "family": "frontend",
+  "name": "Seed Candidate 15",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "React",
+   "Responsive Design",
+   "JavaScript",
+   "Jest",
+   "CSS",
+   "Tailwind CSS",
+   "HTML",
+   "Git",
+   "Machine Learning",
+   "PostgreSQL"
+  ],
+  "resumeText": "Web Developer with 1 years of experience. Worked on projects using React, Responsive Design, JS, Jest, CSS. Also familiar with Tailwind CSS, HTML, Git, ML, PostgreSQL. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C016",
+  "family": "frontend",
+  "name": "Seed Candidate 16",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Frontend Developer",
+  "skills": [
+   "CSS",
+   "Tailwind CSS",
+   "TypeScript",
+   "Redux",
+   "HTML"
+  ],
+  "resumeText": "Frontend Developer with 9 years of experience. Worked on projects using CSS, Tailwind CSS, TypeScript, Redux, HTML. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C017",
+  "family": "frontend",
+  "name": "Seed Candidate 17",
+  "yearsOfExperience": 0,
+  "careerGoal": "Grow as a Web Developer",
+  "skills": [
+   "Jest",
+   "TypeScript",
+   "Tailwind CSS",
+   "Redux",
+   "CSS",
+   "HTML",
+   "Responsive Design",
+   "Git",
+   "PostgreSQL",
+   "NodeJS"
+  ],
+  "resumeText": "Web Developer with 0 years of experience. Worked on projects using Jest, TypeScript, Tailwind CSS, Redux, CSS. Also familiar with HTML, Responsive Design, Git, PostgreSQL, Node.js. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C018",
+  "family": "frontend",
+  "name": "Seed Candidate 18",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a UI Engineer",
+  "skills": [
+   "TypeScript",
+   "React",
+   "HTML",
+   "Redux",
+   "Jest",
+   "CSS"
+  ],
+  "resumeText": "UI Engineer with 9 years of experience. Worked on projects using TypeScript, ReactJS, HTML, Redux, Jest. Also familiar with CSS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C019",
+  "family": "frontend",
+  "name": "Seed Candidate 19",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Frontend Developer",
+  "skills": [
+   "Responsive Design",
+   "Tailwind CSS",
+   "Redux",
+   "Git",
+   "TypeScript",
+   "CSS"
+  ],
+  "resumeText": "Frontend Developer with 6 years of experience. Worked on projects using Responsive Design, Tailwind CSS, Redux, Git, TypeScript. Also familiar with CSS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C020",
+  "family": "frontend",
+  "name": "Seed Candidate 20",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Frontend Developer",
+  "skills": [
+   "HTML",
+   "CSS",
+   "React",
+   "JavaScript",
+   "Jest",
+   "Redux"
+  ],
+  "resumeText": "Frontend Developer with 9 years of experience. Worked on projects using HTML, CSS, ReactJS, JS, Jest. Also familiar with Redux. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C021",
+  "family": "backend",
+  "name": "Seed Candidate 21",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "NodeJS",
+   "RESTful services",
+   "Git",
+   "Postgres",
+   "Redis",
+   "Express",
+   "Android",
+   "TypeScript"
+  ],
+  "resumeText": "API Developer with 2 years of experience. Worked on projects using NodeJS, RESTful services, Git, PostgreSQL, Redis. Also familiar with Express, Android, TypeScript. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C022",
+  "family": "backend",
+  "name": "Seed Candidate 22",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "SQL",
+   "Authentication",
+   "Node.js",
+   "Postgres"
+  ],
+  "resumeText": "API Developer with 7 years of experience. Worked on projects using SQL, Authentication, Node.js, Postgres. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C023",
+  "family": "backend",
+  "name": "Seed Candidate 23",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "Express",
+   "NodeJS",
+   "Git",
+   "SQL",
+   "RESTful services",
+   "Postgres",
+   "Redis",
+   "Authentication",
+   "Firebase",
+   "JS"
+  ],
+  "resumeText": "API Developer with 1 years of experience. Worked on projects using Express, NodeJS, Git, SQL, RESTful services. Also familiar with PostgreSQL, Redis, Authentication, Firebase, JS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C024",
+  "family": "backend",
+  "name": "Seed Candidate 24",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Node.js Engineer",
+  "skills": [
+   "Node.js",
+   "Authentication",
+   "Redis",
+   "SQL",
+   "Git"
+  ],
+  "resumeText": "Node.js Engineer with 3 years of experience. Worked on projects using Node.js, Authentication, Redis, SQL, Git. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C025",
+  "family": "backend",
+  "name": "Seed Candidate 25",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Backend Developer",
+  "skills": [
+   "Git",
+   "Docker",
+   "RESTful services",
+   "Node.js",
+   "Express",
+   "Postgres",
+   "Mongo"
+  ],
+  "resumeText": "Backend Developer with 9 years of experience. Worked on projects using Git, Docker, RESTful services, Node.js, Express. Also familiar with PostgreSQL, Mongo. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C026",
+  "family": "backend",
+  "name": "Seed Candidate 26",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "Docker",
+   "Git",
+   "Postgres",
+   "Node.js",
+   "REST APIs",
+   "Authentication",
+   "Responsive Design",
+   "Redux"
+  ],
+  "resumeText": "API Developer with 7 years of experience. Worked on projects using Docker, Git, Postgres, NodeJS, RESTful services. Also familiar with Authentication, Responsive Design, Redux. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C027",
+  "family": "backend",
+  "name": "Seed Candidate 27",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Node.js Engineer",
+  "skills": [
+   "PostgreSQL",
+   "Express",
+   "Git",
+   "Authentication"
+  ],
+  "resumeText": "Node.js Engineer with 1 years of experience. Worked on projects using PostgreSQL, Express, Git, Authentication. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C028",
+  "family": "backend",
+  "name": "Seed Candidate 28",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Backend Developer",
+  "skills": [
+   "Node.js",
+   "Docker",
+   "Express",
+   "PostgreSQL",
+   "SQL",
+   "Authentication",
+   "Mongo",
+   "ML",
+   "Tailwind CSS"
+  ],
+  "resumeText": "Backend Developer with 8 years of experience. Worked on projects using NodeJS, Docker, Express, PostgreSQL, SQL. Also familiar with Authentication, Mongo, ML, Tailwind CSS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C029",
+  "family": "backend",
+  "name": "Seed Candidate 29",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Software Engineer (Backend)",
+  "skills": [
+   "Authentication",
+   "RESTful services",
+   "Mongo",
+   "Express"
+  ],
+  "resumeText": "Software Engineer (Backend) with 3 years of experience. Worked on projects using Authentication, REST APIs, Mongo, Express. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C030",
+  "family": "backend",
+  "name": "Seed Candidate 30",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "Express",
+   "Docker",
+   "Git",
+   "SQL",
+   "NodeJS",
+   "Mongo",
+   "Redis",
+   "RESTful services"
+  ],
+  "resumeText": "API Developer with 1 years of experience. Worked on projects using Express, Docker, Git, SQL, Node.js. Also familiar with MongoDB, Redis, REST APIs. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C031",
+  "family": "backend",
+  "name": "Seed Candidate 31",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "REST APIs",
+   "MongoDB",
+   "Git",
+   "SQL",
+   "HTML",
+   "TypeScript"
+  ],
+  "resumeText": "API Developer with 9 years of experience. Worked on projects using REST APIs, MongoDB, Git, SQL, HTML. Also familiar with TypeScript. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C032",
+  "family": "backend",
+  "name": "Seed Candidate 32",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a Node.js Engineer",
+  "skills": [
+   "Express",
+   "RESTful services",
+   "Node.js",
+   "SQL",
+   "Git",
+   "PostgreSQL"
+  ],
+  "resumeText": "Node.js Engineer with 4 years of experience. Worked on projects using Express, RESTful services, NodeJS, SQL, Git. Also familiar with Postgres. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C033",
+  "family": "backend",
+  "name": "Seed Candidate 33",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Software Engineer (Backend)",
+  "skills": [
+   "SQL",
+   "REST APIs",
+   "Redis",
+   "Mongo"
+  ],
+  "resumeText": "Software Engineer (Backend) with 1 years of experience. Worked on projects using SQL, REST APIs, Redis, Mongo. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C034",
+  "family": "backend",
+  "name": "Seed Candidate 34",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Backend Developer",
+  "skills": [
+   "RESTful services",
+   "Authentication",
+   "PostgreSQL",
+   "NodeJS",
+   "iOS",
+   "Flutter"
+  ],
+  "resumeText": "Backend Developer with 1 years of experience. Worked on projects using RESTful services, Authentication, PostgreSQL, Node.js, iOS. Also familiar with Flutter. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C035",
+  "family": "backend",
+  "name": "Seed Candidate 35",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a Backend Developer",
+  "skills": [
+   "Git",
+   "Express",
+   "Docker",
+   "NodeJS",
+   "Pandas",
+   "Kubernetes"
+  ],
+  "resumeText": "Backend Developer with 4 years of experience. Worked on projects using Git, Express, Docker, Node.js, Pandas. Also familiar with K8s. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C036",
+  "family": "backend",
+  "name": "Seed Candidate 36",
+  "yearsOfExperience": 0,
+  "careerGoal": "Grow as a Node.js Engineer",
+  "skills": [
+   "Git",
+   "NodeJS",
+   "Authentication",
+   "Express"
+  ],
+  "resumeText": "Node.js Engineer with 0 years of experience. Worked on projects using Git, Node.js, Authentication, Express. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C037",
+  "family": "backend",
+  "name": "Seed Candidate 37",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Node.js Engineer",
+  "skills": [
+   "Express",
+   "Node.js",
+   "SQL",
+   "Mongo",
+   "CSS",
+   "HTML"
+  ],
+  "resumeText": "Node.js Engineer with 5 years of experience. Worked on projects using Express, NodeJS, SQL, Mongo, CSS. Also familiar with HTML. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C038",
+  "family": "backend",
+  "name": "Seed Candidate 38",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "Docker",
+   "PostgreSQL",
+   "Node.js",
+   "Express",
+   "Mongo",
+   "Kotlin",
+   "HTML"
+  ],
+  "resumeText": "API Developer with 2 years of experience. Worked on projects using Docker, PostgreSQL, Node.js, Express, MongoDB. Also familiar with Kotlin, HTML. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C039",
+  "family": "backend",
+  "name": "Seed Candidate 39",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a API Developer",
+  "skills": [
+   "Authentication",
+   "SQL",
+   "Express",
+   "Node.js",
+   "MongoDB",
+   "REST APIs"
+  ],
+  "resumeText": "API Developer with 2 years of experience. Worked on projects using Authentication, SQL, Express, Node.js, MongoDB. Also familiar with RESTful services. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C040",
+  "family": "backend",
+  "name": "Seed Candidate 40",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Software Engineer (Backend)",
+  "skills": [
+   "NodeJS",
+   "MongoDB",
+   "Docker",
+   "SQL",
+   "Redis",
+   "Express",
+   "PostgreSQL"
+  ],
+  "resumeText": "Software Engineer (Backend) with 9 years of experience. Worked on projects using NodeJS, MongoDB, Docker, SQL, Redis. Also familiar with Express, Postgres. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C041",
+  "family": "data",
+  "name": "Seed Candidate 41",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Machine Learning Engineer",
+  "skills": [
+   "Machine Learning",
+   "NumPy",
+   "SQL",
+   "Deep Learning",
+   "Python",
+   "Scikit-learn",
+   "Pandas",
+   "Data Visualization",
+   "Agile",
+   "Git"
+  ],
+  "resumeText": "Machine Learning Engineer with 8 years of experience. Worked on projects using ML, NumPy, SQL, Deep Learning, Python. Also familiar with Scikit-learn, Pandas, Data Visualization, Agile, Git. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C042",
+  "family": "data",
+  "name": "Seed Candidate 42",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a NLP Engineer",
+  "skills": [
+   "Pandas",
+   "NumPy",
+   "SQL",
+   "NLP"
+  ],
+  "resumeText": "NLP Engineer with 8 years of experience. Worked on projects using Pandas, NumPy, SQL, NLP. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C043",
+  "family": "data",
+  "name": "Seed Candidate 43",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a NLP Engineer",
+  "skills": [
+   "Python",
+   "ML",
+   "Data Visualization",
+   "Statistics"
+  ],
+  "resumeText": "NLP Engineer with 1 years of experience. Worked on projects using Python, ML, Data Visualization, Statistics. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C044",
+  "family": "data",
+  "name": "Seed Candidate 44",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Machine Learning Engineer",
+  "skills": [
+   "SQL",
+   "Statistics",
+   "Python",
+   "NLP",
+   "Pandas",
+   "ML",
+   "Data Visualization"
+  ],
+  "resumeText": "Machine Learning Engineer with 6 years of experience. Worked on projects using SQL, Statistics, Python, NLP, Pandas. Also familiar with Machine Learning, Data Visualization. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C045",
+  "family": "data",
+  "name": "Seed Candidate 45",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Data Analyst",
+  "skills": [
+   "Deep Learning",
+   "SQL",
+   "Python",
+   "Statistics",
+   "ML",
+   "NLP",
+   "NumPy",
+   "Data Visualization"
+  ],
+  "resumeText": "Data Analyst with 6 years of experience. Worked on projects using Deep Learning, SQL, Python, Statistics, ML. Also familiar with NLP, NumPy, Data Visualization. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C046",
+  "family": "data",
+  "name": "Seed Candidate 46",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Data Scientist",
+  "skills": [
+   "Pandas",
+   "Statistics",
+   "Scikit-learn",
+   "Data Visualization"
+  ],
+  "resumeText": "Data Scientist with 1 years of experience. Worked on projects using Pandas, Statistics, Scikit-learn, Data Visualization. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C047",
+  "family": "data",
+  "name": "Seed Candidate 47",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a NLP Engineer",
+  "skills": [
+   "ML",
+   "Statistics",
+   "NLP",
+   "Python",
+   "Authentication",
+   "React Native"
+  ],
+  "resumeText": "NLP Engineer with 9 years of experience. Worked on projects using ML, Statistics, NLP, Python, Authentication. Also familiar with React Native. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C048",
+  "family": "data",
+  "name": "Seed Candidate 48",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Data Scientist",
+  "skills": [
+   "NumPy",
+   "Python",
+   "SQL",
+   "Scikit-learn",
+   "Pandas",
+   "Machine Learning"
+  ],
+  "resumeText": "Data Scientist with 8 years of experience. Worked on projects using NumPy, Python, SQL, Scikit-learn, Pandas. Also familiar with Machine Learning. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C049",
+  "family": "data",
+  "name": "Seed Candidate 49",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a NLP Engineer",
+  "skills": [
+   "Scikit-learn",
+   "NLP",
+   "Data Visualization",
+   "Deep Learning",
+   "Machine Learning",
+   "Statistics"
+  ],
+  "resumeText": "NLP Engineer with 9 years of experience. Worked on projects using Scikit-learn, NLP, Data Visualization, Deep Learning, ML. Also familiar with Statistics. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C050",
+  "family": "data",
+  "name": "Seed Candidate 50",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Data Analyst",
+  "skills": [
+   "Python",
+   "ML",
+   "NLP",
+   "SQL",
+   "Scikit-learn",
+   "Pandas",
+   "Deep Learning",
+   "Data Visualization"
+  ],
+  "resumeText": "Data Analyst with 9 years of experience. Worked on projects using Python, ML, NLP, SQL, Scikit-learn. Also familiar with Pandas, Deep Learning, Data Visualization. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C051",
+  "family": "data",
+  "name": "Seed Candidate 51",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Data Analyst",
+  "skills": [
+   "Python",
+   "Statistics",
+   "Machine Learning",
+   "Data Visualization",
+   "Deep Learning",
+   "Linux",
+   "Responsive Design"
+  ],
+  "resumeText": "Data Analyst with 6 years of experience. Worked on projects using Python, Statistics, ML, Data Visualization, Deep Learning. Also familiar with Linux, Responsive Design. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C052",
+  "family": "data",
+  "name": "Seed Candidate 52",
+  "yearsOfExperience": 0,
+  "careerGoal": "Grow as a Machine Learning Engineer",
+  "skills": [
+   "Statistics",
+   "Machine Learning",
+   "NumPy",
+   "Deep Learning",
+   "Scikit-learn",
+   "Data Visualization"
+  ],
+  "resumeText": "Machine Learning Engineer with 0 years of experience. Worked on projects using Statistics, ML, NumPy, Deep Learning, Scikit-learn. Also familiar with Data Visualization. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C053",
+  "family": "data",
+  "name": "Seed Candidate 53",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Data Analyst",
+  "skills": [
+   "SQL",
+   "Data Visualization",
+   "Scikit-learn",
+   "NumPy",
+   "Pandas",
+   "NLP"
+  ],
+  "resumeText": "Data Analyst with 5 years of experience. Worked on projects using SQL, Data Visualization, Scikit-learn, NumPy, Pandas. Also familiar with NLP. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C054",
+  "family": "data",
+  "name": "Seed Candidate 54",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Data Analyst",
+  "skills": [
+   "NumPy",
+   "Pandas",
+   "Scikit-learn",
+   "Data Visualization",
+   "SQL",
+   "ML",
+   "NLP"
+  ],
+  "resumeText": "Data Analyst with 1 years of experience. Worked on projects using NumPy, Pandas, Scikit-learn, Data Visualization, SQL. Also familiar with Machine Learning, NLP. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C055",
+  "family": "data",
+  "name": "Seed Candidate 55",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Machine Learning Engineer",
+  "skills": [
+   "Scikit-learn",
+   "NumPy",
+   "Data Visualization",
+   "Deep Learning",
+   "Statistics"
+  ],
+  "resumeText": "Machine Learning Engineer with 2 years of experience. Worked on projects using Scikit-learn, NumPy, Data Visualization, Deep Learning, Statistics. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C056",
+  "family": "data",
+  "name": "Seed Candidate 56",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a NLP Engineer",
+  "skills": [
+   "Deep Learning",
+   "NumPy",
+   "NLP",
+   "Data Visualization",
+   "Machine Learning"
+  ],
+  "resumeText": "NLP Engineer with 4 years of experience. Worked on projects using Deep Learning, NumPy, NLP, Data Visualization, ML. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C057",
+  "family": "data",
+  "name": "Seed Candidate 57",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Data Analyst",
+  "skills": [
+   "Deep Learning",
+   "Machine Learning",
+   "NLP",
+   "Data Visualization",
+   "NumPy",
+   "Statistics",
+   "SQL",
+   "Scikit-learn"
+  ],
+  "resumeText": "Data Analyst with 3 years of experience. Worked on projects using Deep Learning, ML, NLP, Data Visualization, NumPy. Also familiar with Statistics, SQL, Scikit-learn. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C058",
+  "family": "data",
+  "name": "Seed Candidate 58",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a NLP Engineer",
+  "skills": [
+   "NumPy",
+   "Pandas",
+   "NLP",
+   "SQL",
+   "Scikit-learn",
+   "ML"
+  ],
+  "resumeText": "NLP Engineer with 6 years of experience. Worked on projects using NumPy, Pandas, NLP, SQL, Scikit-learn. Also familiar with Machine Learning. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C059",
+  "family": "data",
+  "name": "Seed Candidate 59",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Machine Learning Engineer",
+  "skills": [
+   "Scikit-learn",
+   "Python",
+   "SQL",
+   "Pandas",
+   "NumPy",
+   "JavaScript",
+   "Tailwind CSS"
+  ],
+  "resumeText": "Machine Learning Engineer with 9 years of experience. Worked on projects using Scikit-learn, Python, SQL, Pandas, NumPy. Also familiar with JavaScript, Tailwind CSS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C060",
+  "family": "data",
+  "name": "Seed Candidate 60",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Data Scientist",
+  "skills": [
+   "Data Visualization",
+   "Statistics",
+   "Machine Learning",
+   "NLP",
+   "NumPy",
+   "SQL",
+   "Python"
+  ],
+  "resumeText": "Data Scientist with 5 years of experience. Worked on projects using Data Visualization, Statistics, ML, NLP, NumPy. Also familiar with SQL, Python. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C061",
+  "family": "devops",
+  "name": "Seed Candidate 61",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a DevOps Engineer",
+  "skills": [
+   "Azure",
+   "Python",
+   "Terraform",
+   "CI/CD",
+   "AWS",
+   "Kubernetes"
+  ],
+  "resumeText": "DevOps Engineer with 7 years of experience. Worked on projects using Azure, Python, Terraform, CI/CD, AWS. Also familiar with Kubernetes. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C062",
+  "family": "devops",
+  "name": "Seed Candidate 62",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Platform Engineer",
+  "skills": [
+   "CI/CD",
+   "Docker",
+   "Python",
+   "Terraform",
+   "Git",
+   "K8s",
+   "AWS"
+  ],
+  "resumeText": "Platform Engineer with 9 years of experience. Worked on projects using CI/CD, Docker, Python, Terraform, Git. Also familiar with Kubernetes, AWS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C063",
+  "family": "devops",
+  "name": "Seed Candidate 63",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a Cloud Engineer",
+  "skills": [
+   "Terraform",
+   "Linux",
+   "Azure",
+   "Python",
+   "Git",
+   "K8s",
+   "Docker"
+  ],
+  "resumeText": "Cloud Engineer with 7 years of experience. Worked on projects using Terraform, Linux, Azure, Python, Git. Also familiar with Kubernetes, Docker. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C064",
+  "family": "devops",
+  "name": "Seed Candidate 64",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a DevOps Engineer",
+  "skills": [
+   "Terraform",
+   "AWS",
+   "CI/CD",
+   "Monitoring",
+   "Azure",
+   "K8s",
+   "Docker"
+  ],
+  "resumeText": "DevOps Engineer with 1 years of experience. Worked on projects using Terraform, AWS, CI/CD, Monitoring, Azure. Also familiar with Kubernetes, Docker. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C065",
+  "family": "devops",
+  "name": "Seed Candidate 65",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a Site Reliability Engineer",
+  "skills": [
+   "Terraform",
+   "Monitoring",
+   "Python",
+   "CI/CD",
+   "Express",
+   "Postman"
+  ],
+  "resumeText": "Site Reliability Engineer with 7 years of experience. Worked on projects using Terraform, Monitoring, Python, CI/CD, Express. Also familiar with Postman. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C066",
+  "family": "devops",
+  "name": "Seed Candidate 66",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Site Reliability Engineer",
+  "skills": [
+   "Terraform",
+   "AWS",
+   "Azure",
+   "Kubernetes"
+  ],
+  "resumeText": "Site Reliability Engineer with 3 years of experience. Worked on projects using Terraform, AWS, Azure, Kubernetes. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C067",
+  "family": "devops",
+  "name": "Seed Candidate 67",
+  "yearsOfExperience": 0,
+  "careerGoal": "Grow as a Cloud Engineer",
+  "skills": [
+   "AWS",
+   "Monitoring",
+   "CI/CD",
+   "Linux",
+   "Kotlin",
+   "SQL"
+  ],
+  "resumeText": "Cloud Engineer with 0 years of experience. Worked on projects using AWS, Monitoring, CI/CD, Linux, Kotlin. Also familiar with SQL. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C068",
+  "family": "devops",
+  "name": "Seed Candidate 68",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a DevOps Engineer",
+  "skills": [
+   "CI/CD",
+   "Docker",
+   "Git",
+   "Linux",
+   "Terraform",
+   "Azure",
+   "Python",
+   "Selenium",
+   "Cypress"
+  ],
+  "resumeText": "DevOps Engineer with 1 years of experience. Worked on projects using CI/CD, Docker, Git, Linux, Terraform. Also familiar with Azure, Python, Selenium, Cypress. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C069",
+  "family": "devops",
+  "name": "Seed Candidate 69",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Platform Engineer",
+  "skills": [
+   "Azure",
+   "CI/CD",
+   "AWS",
+   "Python",
+   "Docker",
+   "Terraform",
+   "Kubernetes"
+  ],
+  "resumeText": "Platform Engineer with 3 years of experience. Worked on projects using Azure, CI/CD, AWS, Python, Docker. Also familiar with Terraform, Kubernetes. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C070",
+  "family": "devops",
+  "name": "Seed Candidate 70",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Platform Engineer",
+  "skills": [
+   "CI/CD",
+   "AWS",
+   "Monitoring",
+   "Linux",
+   "Python",
+   "Kubernetes",
+   "Terraform",
+   "Azure"
+  ],
+  "resumeText": "Platform Engineer with 2 years of experience. Worked on projects using CI/CD, AWS, Monitoring, Linux, Python. Also familiar with Kubernetes, Terraform, Azure. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C071",
+  "family": "devops",
+  "name": "Seed Candidate 71",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a DevOps Engineer",
+  "skills": [
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "Azure",
+   "Monitoring",
+   "Terraform",
+   "JS",
+   "Node.js"
+  ],
+  "resumeText": "DevOps Engineer with 8 years of experience. Worked on projects using Docker, K8s, Linux, Azure, Monitoring. Also familiar with Terraform, JavaScript, NodeJS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C072",
+  "family": "devops",
+  "name": "Seed Candidate 72",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a DevOps Engineer",
+  "skills": [
+   "CI/CD",
+   "Azure",
+   "Python",
+   "AWS",
+   "Terraform",
+   "Monitoring",
+   "Git",
+   "K8s"
+  ],
+  "resumeText": "DevOps Engineer with 8 years of experience. Worked on projects using CI/CD, Azure, Python, AWS, Terraform. Also familiar with Monitoring, Git, Kubernetes. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C073",
+  "family": "devops",
+  "name": "Seed Candidate 73",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Platform Engineer",
+  "skills": [
+   "Docker",
+   "Linux",
+   "Azure",
+   "Python",
+   "Terraform",
+   "K8s",
+   "Git",
+   "Monitoring"
+  ],
+  "resumeText": "Platform Engineer with 3 years of experience. Worked on projects using Docker, Linux, Azure, Python, Terraform. Also familiar with Kubernetes, Git, Monitoring. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C074",
+  "family": "devops",
+  "name": "Seed Candidate 74",
+  "yearsOfExperience": 0,
+  "careerGoal": "Grow as a Site Reliability Engineer",
+  "skills": [
+   "Docker",
+   "Kubernetes",
+   "Azure",
+   "AWS",
+   "Python",
+   "CI/CD",
+   "Monitoring"
+  ],
+  "resumeText": "Site Reliability Engineer with 0 years of experience. Worked on projects using Docker, K8s, Azure, AWS, Python. Also familiar with CI/CD, Monitoring. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C075",
+  "family": "devops",
+  "name": "Seed Candidate 75",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a Platform Engineer",
+  "skills": [
+   "Azure",
+   "Linux",
+   "CI/CD",
+   "Python",
+   "AWS",
+   "Terraform",
+   "Kubernetes"
+  ],
+  "resumeText": "Platform Engineer with 7 years of experience. Worked on projects using Azure, Linux, CI/CD, Python, AWS. Also familiar with Terraform, K8s. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C076",
+  "family": "devops",
+  "name": "Seed Candidate 76",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Cloud Engineer",
+  "skills": [
+   "Git",
+   "CI/CD",
+   "Python",
+   "AWS",
+   "K8s",
+   "TypeScript",
+   "JavaScript"
+  ],
+  "resumeText": "Cloud Engineer with 5 years of experience. Worked on projects using Git, CI/CD, Python, AWS, K8s. Also familiar with TypeScript, JS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C077",
+  "family": "devops",
+  "name": "Seed Candidate 77",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a DevOps Engineer",
+  "skills": [
+   "Azure",
+   "Docker",
+   "CI/CD",
+   "Monitoring",
+   "AWS",
+   "Mongo",
+   "HTML"
+  ],
+  "resumeText": "DevOps Engineer with 7 years of experience. Worked on projects using Azure, Docker, CI/CD, Monitoring, AWS. Also familiar with MongoDB, HTML. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C078",
+  "family": "devops",
+  "name": "Seed Candidate 78",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Cloud Engineer",
+  "skills": [
+   "Python",
+   "Docker",
+   "K8s",
+   "Linux",
+   "Monitoring",
+   "Git",
+   "Terraform",
+   "SQL",
+   "Manual Testing"
+  ],
+  "resumeText": "Cloud Engineer with 1 years of experience. Worked on projects using Python, Docker, K8s, Linux, Monitoring. Also familiar with Git, Terraform, SQL, Manual Testing. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C079",
+  "family": "devops",
+  "name": "Seed Candidate 79",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Site Reliability Engineer",
+  "skills": [
+   "Python",
+   "Monitoring",
+   "CI/CD",
+   "AWS",
+   "Linux",
+   "Git",
+   "Kubernetes"
+  ],
+  "resumeText": "Site Reliability Engineer with 8 years of experience. Worked on projects using Python, Monitoring, CI/CD, AWS, Linux. Also familiar with Git, Kubernetes. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C080",
+  "family": "devops",
+  "name": "Seed Candidate 80",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Platform Engineer",
+  "skills": [
+   "Azure",
+   "Terraform",
+   "Docker",
+   "K8s",
+   "Linux",
+   "Git"
+  ],
+  "resumeText": "Platform Engineer with 5 years of experience. Worked on projects using Azure, Terraform, Docker, Kubernetes, Linux. Also familiar with Git. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C081",
+  "family": "mobile",
+  "name": "Seed Candidate 81",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Flutter",
+   "Kotlin",
+   "React Native",
+   "RESTful services",
+   "iOS",
+   "Swift"
+  ],
+  "resumeText": "Android Developer with 2 years of experience. Worked on projects using Flutter, Kotlin, React Native, REST APIs, iOS. Also familiar with Swift. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C082",
+  "family": "mobile",
+  "name": "Seed Candidate 82",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Android",
+   "Kotlin",
+   "JS",
+   "RESTful services",
+   "Git",
+   "Firebase",
+   "iOS"
+  ],
+  "resumeText": "Android Developer with 2 years of experience. Worked on projects using Android, Kotlin, JavaScript, RESTful services, Git. Also familiar with Firebase, iOS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C083",
+  "family": "mobile",
+  "name": "Seed Candidate 83",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Git",
+   "JavaScript",
+   "iOS",
+   "React Native",
+   "REST APIs",
+   "Kotlin"
+  ],
+  "resumeText": "Android Developer with 2 years of experience. Worked on projects using Git, JavaScript, iOS, React Native, REST APIs. Also familiar with Kotlin. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C084",
+  "family": "mobile",
+  "name": "Seed Candidate 84",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Git",
+   "Kotlin",
+   "JavaScript",
+   "Flutter",
+   "Firebase",
+   "React Native",
+   "Swift"
+  ],
+  "resumeText": "Android Developer with 3 years of experience. Worked on projects using Git, Kotlin, JavaScript, Flutter, Firebase. Also familiar with React Native, Swift. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C085",
+  "family": "mobile",
+  "name": "Seed Candidate 85",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a React Native Developer",
+  "skills": [
+   "Flutter",
+   "iOS",
+   "Swift",
+   "RESTful services",
+   "Kotlin",
+   "Git",
+   "Android"
+  ],
+  "resumeText": "React Native Developer with 7 years of experience. Worked on projects using Flutter, iOS, Swift, REST APIs, Kotlin. Also familiar with Git, Android. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C086",
+  "family": "mobile",
+  "name": "Seed Candidate 86",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Mobile App Developer",
+  "skills": [
+   "iOS",
+   "React Native",
+   "JavaScript",
+   "Kotlin"
+  ],
+  "resumeText": "Mobile App Developer with 1 years of experience. Worked on projects using iOS, React Native, JS, Kotlin. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C087",
+  "family": "mobile",
+  "name": "Seed Candidate 87",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Mobile App Developer",
+  "skills": [
+   "Flutter",
+   "iOS",
+   "Kotlin",
+   "JS"
+  ],
+  "resumeText": "Mobile App Developer with 3 years of experience. Worked on projects using Flutter, iOS, Kotlin, JS. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C088",
+  "family": "mobile",
+  "name": "Seed Candidate 88",
+  "yearsOfExperience": 8,
+  "careerGoal": "Grow as a Flutter Developer",
+  "skills": [
+   "Git",
+   "JavaScript",
+   "Firebase",
+   "React Native",
+   "iOS",
+   "Flutter",
+   "Redux",
+   "Kubernetes"
+  ],
+  "resumeText": "Flutter Developer with 8 years of experience. Worked on projects using Git, JS, Firebase, React Native, iOS. Also familiar with Flutter, Redux, K8s. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C089",
+  "family": "mobile",
+  "name": "Seed Candidate 89",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a React Native Developer",
+  "skills": [
+   "Flutter",
+   "Swift",
+   "React Native",
+   "Git",
+   "Kotlin",
+   "Firebase",
+   "Android",
+   "Docker",
+   "Jest"
+  ],
+  "resumeText": "React Native Developer with 6 years of experience. Worked on projects using Flutter, Swift, React Native, Git, Kotlin. Also familiar with Firebase, Android, Docker, Jest. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C090",
+  "family": "mobile",
+  "name": "Seed Candidate 90",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a Flutter Developer",
+  "skills": [
+   "iOS",
+   "Kotlin",
+   "Swift",
+   "Git",
+   "React Native",
+   "Android",
+   "Flutter",
+   "Firebase"
+  ],
+  "resumeText": "Flutter Developer with 4 years of experience. Worked on projects using iOS, Kotlin, Swift, Git, React Native. Also familiar with Android, Flutter, Firebase. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C091",
+  "family": "mobile",
+  "name": "Seed Candidate 91",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Git",
+   "Kotlin",
+   "RESTful services",
+   "iOS",
+   "Swift",
+   "React Native",
+   "JS"
+  ],
+  "resumeText": "Android Developer with 9 years of experience. Worked on projects using Git, Kotlin, RESTful services, iOS, Swift. Also familiar with React Native, JS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C092",
+  "family": "mobile",
+  "name": "Seed Candidate 92",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "React Native",
+   "Flutter",
+   "RESTful services",
+   "Swift",
+   "iOS",
+   "Git",
+   "JS"
+  ],
+  "resumeText": "Android Developer with 2 years of experience. Worked on projects using React Native, Flutter, RESTful services, Swift, iOS. Also familiar with Git, JavaScript. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C093",
+  "family": "mobile",
+  "name": "Seed Candidate 93",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Android",
+   "iOS",
+   "React Native",
+   "Flutter",
+   "Firebase",
+   "Swift",
+   "Kotlin",
+   "ReactJS",
+   "Linux"
+  ],
+  "resumeText": "Android Developer with 9 years of experience. Worked on projects using Android, iOS, React Native, Flutter, Firebase. Also familiar with Swift, Kotlin, React, Linux. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C094",
+  "family": "mobile",
+  "name": "Seed Candidate 94",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Swift",
+   "React Native",
+   "REST APIs",
+   "JS",
+   "Android"
+  ],
+  "resumeText": "Android Developer with 2 years of experience. Worked on projects using Swift, React Native, RESTful services, JavaScript, Android. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C095",
+  "family": "mobile",
+  "name": "Seed Candidate 95",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a React Native Developer",
+  "skills": [
+   "Android",
+   "React Native",
+   "REST APIs",
+   "iOS"
+  ],
+  "resumeText": "React Native Developer with 3 years of experience. Worked on projects using Android, React Native, RESTful services, iOS. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C096",
+  "family": "mobile",
+  "name": "Seed Candidate 96",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a Mobile App Developer",
+  "skills": [
+   "Git",
+   "React Native",
+   "JavaScript",
+   "Kotlin",
+   "Android",
+   "Swift"
+  ],
+  "resumeText": "Mobile App Developer with 7 years of experience. Worked on projects using Git, React Native, JavaScript, Kotlin, Android. Also familiar with Swift. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C097",
+  "family": "mobile",
+  "name": "Seed Candidate 97",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "Android",
+   "JavaScript",
+   "Swift",
+   "iOS",
+   "Kotlin",
+   "Flutter",
+   "Git",
+   "REST APIs"
+  ],
+  "resumeText": "Android Developer with 7 years of experience. Worked on projects using Android, JS, Swift, iOS, Kotlin. Also familiar with Flutter, Git, REST APIs. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C098",
+  "family": "mobile",
+  "name": "Seed Candidate 98",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Android Developer",
+  "skills": [
+   "iOS",
+   "REST APIs",
+   "Android",
+   "React Native",
+   "Kotlin",
+   "JS",
+   "Flutter",
+   "Swift"
+  ],
+  "resumeText": "Android Developer with 2 years of experience. Worked on projects using iOS, REST APIs, Android, React Native, Kotlin. Also familiar with JS, Flutter, Swift. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C099",
+  "family": "mobile",
+  "name": "Seed Candidate 99",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a React Native Developer",
+  "skills": [
+   "Git",
+   "Firebase",
+   "iOS",
+   "React Native",
+   "Flutter",
+   "Kotlin",
+   "JavaScript",
+   "Android",
+   "SQL",
+   "Authentication"
+  ],
+  "resumeText": "React Native Developer with 1 years of experience. Worked on projects using Git, Firebase, iOS, React Native, Flutter. Also familiar with Kotlin, JavaScript, Android, SQL, Authentication. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C100",
+  "family": "mobile",
+  "name": "Seed Candidate 100",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Flutter Developer",
+  "skills": [
+   "Flutter",
+   "iOS",
+   "Git",
+   "Kotlin",
+   "JS"
+  ],
+  "resumeText": "Flutter Developer with 3 years of experience. Worked on projects using Flutter, iOS, Git, Kotlin, JS. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C101",
+  "family": "qa",
+  "name": "Seed Candidate 101",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a SDET",
+  "skills": [
+   "Manual Testing",
+   "Jest",
+   "Cypress",
+   "Selenium"
+  ],
+  "resumeText": "SDET with 6 years of experience. Worked on projects using Manual Testing, Jest, Cypress, Selenium. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C102",
+  "family": "qa",
+  "name": "Seed Candidate 102",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Test Automation Engineer",
+  "skills": [
+   "Manual Testing",
+   "Selenium",
+   "Git",
+   "CI/CD",
+   "Jest",
+   "Test Automation"
+  ],
+  "resumeText": "Test Automation Engineer with 3 years of experience. Worked on projects using Manual Testing, Selenium, Git, CI/CD, Jest. Also familiar with Test Automation. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C103",
+  "family": "qa",
+  "name": "Seed Candidate 103",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Test Automation Engineer",
+  "skills": [
+   "Test Automation",
+   "Selenium",
+   "SQL",
+   "Jest",
+   "Git",
+   "Cypress"
+  ],
+  "resumeText": "Test Automation Engineer with 6 years of experience. Worked on projects using Test Automation, Selenium, SQL, Jest, Git. Also familiar with Cypress. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C104",
+  "family": "qa",
+  "name": "Seed Candidate 104",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a QA Engineer",
+  "skills": [
+   "Manual Testing",
+   "Agile",
+   "Cypress",
+   "Jest",
+   "Postman"
+  ],
+  "resumeText": "QA Engineer with 7 years of experience. Worked on projects using Manual Testing, Agile, Cypress, Jest, Postman. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C105",
+  "family": "qa",
+  "name": "Seed Candidate 105",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a QA Engineer",
+  "skills": [
+   "Test Automation",
+   "Agile",
+   "Cypress",
+   "Postman",
+   "Jest",
+   "Git",
+   "Manual Testing",
+   "Selenium"
+  ],
+  "resumeText": "QA Engineer with 3 years of experience. Worked on projects using Test Automation, Agile, Cypress, Postman, Jest. Also familiar with Git, Manual Testing, Selenium. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C106",
+  "family": "qa",
+  "name": "Seed Candidate 106",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Quality Analyst",
+  "skills": [
+   "Manual Testing",
+   "Test Automation",
+   "Git",
+   "Selenium",
+   "Authentication",
+   "Redux"
+  ],
+  "resumeText": "Quality Analyst with 6 years of experience. Worked on projects using Manual Testing, Test Automation, Git, Selenium, Authentication. Also familiar with Redux. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C107",
+  "family": "qa",
+  "name": "Seed Candidate 107",
+  "yearsOfExperience": 7,
+  "careerGoal": "Grow as a SDET",
+  "skills": [
+   "Manual Testing",
+   "Cypress",
+   "Selenium",
+   "Agile",
+   "Postman",
+   "SQL",
+   "Jest"
+  ],
+  "resumeText": "SDET with 7 years of experience. Worked on projects using Manual Testing, Cypress, Selenium, Agile, Postman. Also familiar with SQL, Jest. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C108",
+  "family": "qa",
+  "name": "Seed Candidate 108",
+  "yearsOfExperience": 0,
+  "careerGoal": "Grow as a Quality Analyst",
+  "skills": [
+   "Manual Testing",
+   "SQL",
+   "Jest",
+   "Test Automation",
+   "Agile",
+   "Selenium",
+   "Cypress"
+  ],
+  "resumeText": "Quality Analyst with 0 years of experience. Worked on projects using Manual Testing, SQL, Jest, Test Automation, Agile. Also familiar with Selenium, Cypress. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C109",
+  "family": "qa",
+  "name": "Seed Candidate 109",
+  "yearsOfExperience": 9,
+  "careerGoal": "Grow as a Test Automation Engineer",
+  "skills": [
+   "CI/CD",
+   "Postman",
+   "Git",
+   "Agile",
+   "Jest",
+   "Tailwind CSS",
+   "Docker"
+  ],
+  "resumeText": "Test Automation Engineer with 9 years of experience. Worked on projects using CI/CD, Postman, Git, Agile, Jest. Also familiar with Tailwind CSS, Docker. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C110",
+  "family": "qa",
+  "name": "Seed Candidate 110",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a SDET",
+  "skills": [
+   "Agile",
+   "SQL",
+   "Jest",
+   "Cypress",
+   "Selenium",
+   "Postman",
+   "Manual Testing"
+  ],
+  "resumeText": "SDET with 1 years of experience. Worked on projects using Agile, SQL, Jest, Cypress, Selenium. Also familiar with Postman, Manual Testing. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C111",
+  "family": "qa",
+  "name": "Seed Candidate 111",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a Test Automation Engineer",
+  "skills": [
+   "Cypress",
+   "Selenium",
+   "Manual Testing",
+   "Jest",
+   "Test Automation",
+   "CI/CD",
+   "Postman"
+  ],
+  "resumeText": "Test Automation Engineer with 6 years of experience. Worked on projects using Cypress, Selenium, Manual Testing, Jest, Test Automation. Also familiar with CI/CD, Postman. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C112",
+  "family": "qa",
+  "name": "Seed Candidate 112",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a Test Automation Engineer",
+  "skills": [
+   "Manual Testing",
+   "Test Automation",
+   "SQL",
+   "Jest",
+   "Postman",
+   "Statistics",
+   "ReactJS"
+  ],
+  "resumeText": "Test Automation Engineer with 4 years of experience. Worked on projects using Manual Testing, Test Automation, SQL, Jest, Postman. Also familiar with Statistics, ReactJS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C113",
+  "family": "qa",
+  "name": "Seed Candidate 113",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a Quality Analyst",
+  "skills": [
+   "Selenium",
+   "Test Automation",
+   "Jest",
+   "Postman",
+   "SQL",
+   "Statistics",
+   "JS"
+  ],
+  "resumeText": "Quality Analyst with 2 years of experience. Worked on projects using Selenium, Test Automation, Jest, Postman, SQL. Also familiar with Statistics, JS. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C114",
+  "family": "qa",
+  "name": "Seed Candidate 114",
+  "yearsOfExperience": 4,
+  "careerGoal": "Grow as a SDET",
+  "skills": [
+   "Postman",
+   "Test Automation",
+   "Manual Testing",
+   "Jest",
+   "Agile"
+  ],
+  "resumeText": "SDET with 4 years of experience. Worked on projects using Postman, Test Automation, Manual Testing, Jest, Agile. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C115",
+  "family": "qa",
+  "name": "Seed Candidate 115",
+  "yearsOfExperience": 5,
+  "careerGoal": "Grow as a Quality Analyst",
+  "skills": [
+   "Cypress",
+   "CI/CD",
+   "Selenium",
+   "Manual Testing",
+   "Postman",
+   "Agile"
+  ],
+  "resumeText": "Quality Analyst with 5 years of experience. Worked on projects using Cypress, CI/CD, Selenium, Manual Testing, Postman. Also familiar with Agile. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C116",
+  "family": "qa",
+  "name": "Seed Candidate 116",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a QA Engineer",
+  "skills": [
+   "SQL",
+   "Jest",
+   "Selenium",
+   "Test Automation",
+   "Agile",
+   "Postman",
+   "CI/CD"
+  ],
+  "resumeText": "QA Engineer with 3 years of experience. Worked on projects using SQL, Jest, Selenium, Test Automation, Agile. Also familiar with Postman, CI/CD. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C117",
+  "family": "qa",
+  "name": "Seed Candidate 117",
+  "yearsOfExperience": 1,
+  "careerGoal": "Grow as a Test Automation Engineer",
+  "skills": [
+   "Jest",
+   "Postman",
+   "Agile",
+   "CI/CD",
+   "Cypress",
+   "Manual Testing",
+   "Linux",
+   "Python"
+  ],
+  "resumeText": "Test Automation Engineer with 1 years of experience. Worked on projects using Jest, Postman, Agile, CI/CD, Cypress. Also familiar with Manual Testing, Linux, Python. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C118",
+  "family": "qa",
+  "name": "Seed Candidate 118",
+  "yearsOfExperience": 2,
+  "careerGoal": "Grow as a SDET",
+  "skills": [
+   "Agile",
+   "Cypress",
+   "Manual Testing",
+   "Selenium",
+   "Test Automation",
+   "Postman",
+   "Jest"
+  ],
+  "resumeText": "SDET with 2 years of experience. Worked on projects using Agile, Cypress, Manual Testing, Selenium, Test Automation. Also familiar with Postman, Jest. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C119",
+  "family": "qa",
+  "name": "Seed Candidate 119",
+  "yearsOfExperience": 3,
+  "careerGoal": "Grow as a Quality Analyst",
+  "skills": [
+   "Test Automation",
+   "Selenium",
+   "Agile",
+   "Cypress",
+   "Linux",
+   "Monitoring"
+  ],
+  "resumeText": "Quality Analyst with 3 years of experience. Worked on projects using Test Automation, Selenium, Agile, Cypress, Linux. Also familiar with Monitoring. Built and deployed applications and collaborated with cross-functional teams."
+ },
+ {
+  "id": "C120",
+  "family": "qa",
+  "name": "Seed Candidate 120",
+  "yearsOfExperience": 6,
+  "careerGoal": "Grow as a SDET",
+  "skills": [
+   "Test Automation",
+   "Manual Testing",
+   "Jest",
+   "Cypress",
+   "SQL"
+  ],
+  "resumeText": "SDET with 6 years of experience. Worked on projects using Test Automation, Manual Testing, Jest, Cypress, SQL. Also familiar with agile practices. Built and deployed applications and collaborated with cross-functional teams."
+ }
+]

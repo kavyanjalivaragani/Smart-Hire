@@ -1,0 +1,80 @@
+skill_id,preferred_skill_label,alternative_labels,skill_description,skill_category,data_type
+SK001,API Testing,api testing|API Testing fundamentals,Ability to apply API Testing in a professional work context.,Infrastructure,synthetic_reference
+SK002,AWS,aws|AWS fundamentals,Ability to apply AWS in a professional work context.,Infrastructure,synthetic_reference
+SK003,Agile,agile|Agile fundamentals,Ability to apply Agile in a professional work context.,Analytical,synthetic_reference
+SK004,Analytics,analytics|Analytics fundamentals,Ability to apply Analytics in a professional work context.,Business,synthetic_reference
+SK005,Android SDK,android sdk|Android SDK fundamentals,Ability to apply Android SDK in a professional work context.,Business,synthetic_reference
+SK006,Azure,azure|Azure fundamentals,Ability to apply Azure in a professional work context.,Design,synthetic_reference
+SK007,Backup and Recovery,backup and recovery|Backup and Recovery fundamentals,Ability to apply Backup and Recovery in a professional work context.,Infrastructure,synthetic_reference
+SK008,CI/CD,Continuous integration|Continuous delivery,Ability to apply CI/CD in a professional work context.,Design,synthetic_reference
+SK009,CSS,css|CSS fundamentals,Ability to apply CSS in a professional work context.,Design,synthetic_reference
+SK010,Campaign Management,campaign management|Campaign Management fundamentals,Ability to apply Campaign Management in a professional work context.,Business,synthetic_reference
+SK011,Cisco,cisco|Cisco fundamentals,Ability to apply Cisco in a professional work context.,Business,synthetic_reference
+SK012,Communication,communication|Communication fundamentals,Ability to apply Communication in a professional work context.,Technical,synthetic_reference
+SK013,Content Marketing,content marketing|Content Marketing fundamentals,Ability to apply Content Marketing in a professional work context.,Infrastructure,synthetic_reference
+SK014,Core Data,core data|Core Data fundamentals,Ability to apply Core Data in a professional work context.,Technical,synthetic_reference
+SK015,Data Visualization,Data viz|Visual analytics,Ability to apply Data Visualization in a professional work context.,Analytical,synthetic_reference
+SK016,Database Design,database design|Database Design fundamentals,Ability to apply Database Design in a professional work context.,Technical,synthetic_reference
+SK017,Django,django|Django fundamentals,Ability to apply Django in a professional work context.,Analytical,synthetic_reference
+SK018,Docker,docker|Docker fundamentals,Ability to apply Docker in a professional work context.,Design,synthetic_reference
+SK019,Excel,excel|Excel fundamentals,Ability to apply Excel in a professional work context.,Infrastructure,synthetic_reference
+SK020,Express.js,express.js|Express.js fundamentals,Ability to apply Express.js in a professional work context.,Technical,synthetic_reference
+SK021,FastAPI,fastapi|FastAPI fundamentals,Ability to apply FastAPI in a professional work context.,Infrastructure,synthetic_reference
+SK022,Figma,figma|Figma fundamentals,Ability to apply Figma in a professional work context.,Design,synthetic_reference
+SK023,Firebase,firebase|Firebase fundamentals,Ability to apply Firebase in a professional work context.,Design,synthetic_reference
+SK024,Git,git|Git fundamentals,Ability to apply Git in a professional work context.,Design,synthetic_reference
+SK025,Google Analytics,google analytics|Google Analytics fundamentals,Ability to apply Google Analytics in a professional work context.,Design,synthetic_reference
+SK026,HR Analytics,hr analytics|HR Analytics fundamentals,Ability to apply HR Analytics in a professional work context.,Business,synthetic_reference
+SK027,HTML,html|HTML fundamentals,Ability to apply HTML in a professional work context.,Business,synthetic_reference
+SK028,Hibernate,hibernate|Hibernate fundamentals,Ability to apply Hibernate in a professional work context.,Design,synthetic_reference
+SK029,Incident Response,incident response|Incident Response fundamentals,Ability to apply Incident Response in a professional work context.,Design,synthetic_reference
+SK030,JUnit,junit|JUnit fundamentals,Ability to apply JUnit in a professional work context.,Technical,synthetic_reference
+SK031,Java,java|Java fundamentals,Ability to apply Java in a professional work context.,Infrastructure,synthetic_reference
+SK032,JavaScript,JS|ECMAScript,Ability to apply JavaScript in a professional work context.,Technical,synthetic_reference
+SK033,Jira,jira|Jira fundamentals,Ability to apply Jira in a professional work context.,Design,synthetic_reference
+SK034,Kotlin,kotlin|Kotlin fundamentals,Ability to apply Kotlin in a professional work context.,Business,synthetic_reference
+SK035,Kubernetes,kubernetes|Kubernetes fundamentals,Ability to apply Kubernetes in a professional work context.,Analytical,synthetic_reference
+SK036,Linux,linux|Linux fundamentals,Ability to apply Linux in a professional work context.,Business,synthetic_reference
+SK037,Machine Learning,ML|Predictive modelling,Ability to apply Machine Learning in a professional work context.,Business,synthetic_reference
+SK038,Manual Testing,manual testing|Manual Testing fundamentals,Ability to apply Manual Testing in a professional work context.,Business,synthetic_reference
+SK039,Microservices,microservices|Microservices fundamentals,Ability to apply Microservices in a professional work context.,Analytical,synthetic_reference
+SK040,MongoDB,mongodb|MongoDB fundamentals,Ability to apply MongoDB in a professional work context.,Design,synthetic_reference
+SK041,MySQL,mysql|MySQL fundamentals,Ability to apply MySQL in a professional work context.,Design,synthetic_reference
+SK042,Network Security,Cybersecurity|Network protection,Ability to apply Network Security in a professional work context.,Design,synthetic_reference
+SK043,Networking,networking|Networking fundamentals,Ability to apply Networking in a professional work context.,Business,synthetic_reference
+SK044,Node.js,node.js|Node.js fundamentals,Ability to apply Node.js in a professional work context.,Infrastructure,synthetic_reference
+SK045,Pandas,pandas|Pandas fundamentals,Ability to apply Pandas in a professional work context.,Infrastructure,synthetic_reference
+SK046,PostgreSQL,postgresql|PostgreSQL fundamentals,Ability to apply PostgreSQL in a professional work context.,Technical,synthetic_reference
+SK047,Power BI,power bi|Power BI fundamentals,Ability to apply Power BI in a professional work context.,Infrastructure,synthetic_reference
+SK048,Process Mapping,process mapping|Process Mapping fundamentals,Ability to apply Process Mapping in a professional work context.,Business,synthetic_reference
+SK049,Product Strategy,product strategy|Product Strategy fundamentals,Ability to apply Product Strategy in a professional work context.,Design,synthetic_reference
+SK050,Prototyping,prototyping|Prototyping fundamentals,Ability to apply Prototyping in a professional work context.,Infrastructure,synthetic_reference
+SK051,PyTorch,pytorch|PyTorch fundamentals,Ability to apply PyTorch in a professional work context.,Analytical,synthetic_reference
+SK052,Python,Python programming|Python development,Ability to apply Python in a professional work context.,Analytical,synthetic_reference
+SK053,REST APIs,RESTful APIs|API integration,Ability to apply REST APIs in a professional work context.,Design,synthetic_reference
+SK054,React,react|React fundamentals,Ability to apply React in a professional work context.,Infrastructure,synthetic_reference
+SK055,Requirements Gathering,Requirement analysis|Needs analysis,Ability to apply Requirements Gathering in a professional work context.,Business,synthetic_reference
+SK056,Risk Assessment,risk assessment|Risk Assessment fundamentals,Ability to apply Risk Assessment in a professional work context.,Business,synthetic_reference
+SK057,Roadmapping,roadmapping|Roadmapping fundamentals,Ability to apply Roadmapping in a professional work context.,Infrastructure,synthetic_reference
+SK058,SEO,seo|SEO fundamentals,Ability to apply SEO in a professional work context.,Technical,synthetic_reference
+SK059,SIEM,siem|SIEM fundamentals,Ability to apply SIEM in a professional work context.,Technical,synthetic_reference
+SK060,SQL,Structured Query Language|SQL querying,Ability to apply SQL in a professional work context.,Analytical,synthetic_reference
+SK061,Scikit-learn,scikit-learn|Scikit-learn fundamentals,Ability to apply Scikit-learn in a professional work context.,Design,synthetic_reference
+SK062,Selenium,selenium|Selenium fundamentals,Ability to apply Selenium in a professional work context.,Analytical,synthetic_reference
+SK063,Social Media,social media|Social Media fundamentals,Ability to apply Social Media in a professional work context.,Design,synthetic_reference
+SK064,Spring Boot,spring boot|Spring Boot fundamentals,Ability to apply Spring Boot in a professional work context.,Design,synthetic_reference
+SK065,Stakeholder Management,stakeholder management|Stakeholder Management fundamentals,Ability to apply Stakeholder Management in a professional work context.,Design,synthetic_reference
+SK066,Statistics,statistics|Statistics fundamentals,Ability to apply Statistics in a professional work context.,Design,synthetic_reference
+SK067,Swift,swift|Swift fundamentals,Ability to apply Swift in a professional work context.,Business,synthetic_reference
+SK068,TensorFlow,tensorflow|TensorFlow fundamentals,Ability to apply TensorFlow in a professional work context.,Infrastructure,synthetic_reference
+SK069,Terraform,terraform|Terraform fundamentals,Ability to apply Terraform in a professional work context.,Design,synthetic_reference
+SK070,Test Cases,test cases|Test Cases fundamentals,Ability to apply Test Cases in a professional work context.,Infrastructure,synthetic_reference
+SK071,Troubleshooting,troubleshooting|Troubleshooting fundamentals,Ability to apply Troubleshooting in a professional work context.,Design,synthetic_reference
+SK072,TypeScript,typescript|TypeScript fundamentals,Ability to apply TypeScript in a professional work context.,Business,synthetic_reference
+SK073,UI Design,User interface design|Interface design,Ability to apply UI Design in a professional work context.,Business,synthetic_reference
+SK074,UX Design,User experience design|Experience design,Ability to apply UX Design in a professional work context.,Infrastructure,synthetic_reference
+SK075,Unit Testing,unit testing|Unit Testing fundamentals,Ability to apply Unit Testing in a professional work context.,Infrastructure,synthetic_reference
+SK076,User Research,UX research|User studies,Ability to apply User Research in a professional work context.,Analytical,synthetic_reference
+SK077,Wireframing,wireframing|Wireframing fundamentals,Ability to apply Wireframing in a professional work context.,Analytical,synthetic_reference
+SK078,Xcode,xcode|Xcode fundamentals,Ability to apply Xcode in a professional work context.,Technical,synthetic_reference
+SK079,iOS SDK,ios sdk|iOS SDK fundamentals,Ability to apply iOS SDK in a professional work context.,Analytical,synthetic_reference
